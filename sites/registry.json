@@ -19,6 +19,22 @@
       ]
     },
     {
+      "slug": "arclight",
+      "name": "Arclight — 落地页静态镜像",
+      "sourceUrl": "https://rbp-arclight-template.vercel.app/",
+      "description": "Arclight 团队协作消息产品落地页的 1:1 静态镜像，完整保留 Next.js 页面结构、样式、脚本、字体与图片资源。",
+      "status": "review",
+      "previewPath": "sites/arclight/",
+      "readme": "sites/arclight/README.md",
+      "updatedAt": "2026-12-12",
+      "kind": "snapshot",
+      "tags": [
+        "next.js",
+        "landing-page",
+        "static-snapshot"
+      ]
+    },
+    {
       "slug": "artcraft-apps",
       "name": "ArtCraft — Crafting Apps",
       "sourceUrl": "https://getartcraft.com/apps",

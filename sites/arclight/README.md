@@ -43,5 +43,5 @@ python3 -m http.server 8080 --directory .
 - 字体（Geist / Geist Mono）、Logo、客户头像与照片均来自原站静态资源，已本地化到 `_next/` 与 `assets/`、`logos/`，断网可渲染。
 - 原站站内导航（Sign in、Get started 之外的路由）与演示域名未单独收录，点击会离开镜像或落到统一 404 页；按仓库约定不改写镜像 HTML。
 - 原站无外部统计或第三方 CDN 依赖；所有资源均在站点目录内。
+- 为适配 Pages 子路径，做了三处必要的运行时修正：在 `<head>` 注入 `TURBOPACK_CHUNK_BASE_PATH="./_next/"`，让 Turbopack 能找到已本地化的 chunk；关闭 Next Image 的 `/_next/image` 优化，改用本地图片；把脚本里动态拼接的 Pexels 头像地址换成本地资源。原站的入场、滚动显现、计数、FAQ 与主题切换动画均保留。
 - 字体、图片、商标与交互代码版权归原权利人，本镜像仅用于个人学习与研究。
-- 为保证即时加载时首屏动画已完成，CSS 末尾追加了 `.animate-appear{animation-delay:-1.5s!important}`；这是相对原站唯一的人为样式改动。

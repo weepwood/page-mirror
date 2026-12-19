@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { collectExternallyHostedPaths, rewriteHtmlAssetTokens, rewriteJsAssetUrls, rewriteRuntimeConfigUrls } from '../scripts/rewrite-runtime-assets.mjs';
+import { rewriteHtmlAssetTokens, rewriteJsAssetUrls, rewriteRuntimeConfigUrls } from '../scripts/rewrite-runtime-assets.mjs';
 
 const PREFIX = '/page-mirror/sites/demo/';
 const options = siteRoot => ({ siteRoot, sitePrefix: PREFIX });
@@ -77,35 +77,6 @@ test('Nuxt 运行时配置只改路由基准，且只在该站点存在 _nuxt �
   assert.equal(rewriteRuntimeConfigUrls(html, options(site(t))), html);
 });
 
-test('页面用外部域名绝对 URL 引用的路径，分块里的同一路径不改写', t => {
-  const root = site(t);
-  addFile(root, 'assets/chunk-abc.js');
-  writeFileSync(join(root, 'index.html'),
-    '<img src="https://cdn.example.com/assets/chunk-abc.js?x=1"><img src="https://cdn.example.com/data/gone.json">');
-  const hosted = collectExternallyHostedPaths(root, 'https://demo.dev');
-  assert.deepEqual([...hosted], ['assets/chunk-abc.js']);
-  // 页面自己引用的 /data/site.json 不受影响；分块里被 CDN 接管的路径保持原样。
-  const source = 'import("/assets/chunk-abc.js");fetch("/data/site.json")';
-  assert.equal(
-    rewriteJsAssetUrls(source, { ...options(root), externallyHosted: hosted }),
-    'import("/assets/chunk-abc.js");fetch("/page-mirror/sites/demo/data/site.json")');
-});
-
-test('原站自身域名的绝对 URL 不算外部托管；同一条件表达式的两个分支按同一方式加载', t => {
-  const root = site(t);
-  writeFileSync(join(root, 'index.html'), '<meta property="og:image" content="https://demo.dev/soc2-logo.png">');
-  assert.deepEqual([...collectExternallyHostedPaths(root, 'https://demo.dev')], []);
-  // 没有传入原站域名时保持保守：任何绝对 URL 引用都视为外部托管。
-  assert.deepEqual([...collectExternallyHostedPaths(root)], ['soc2-logo.png']);
-  addFile(root, 'data/mobile.json');
-  writeFileSync(join(root, 'about.html'), '<img src="https://cdn.example.com/data/site.json">');
-  const hosted = collectExternallyHostedPaths(root, 'https://demo.dev');
-  const source = 'logo("/soc2-logo.png");load(mobile?"/data/mobile.json":"/data/site.json")';
-  assert.equal(
-    rewriteJsAssetUrls(source, { ...options(root), externallyHosted: hosted }),
-    'logo("/page-mirror/sites/demo/soc2-logo.png");load(mobile?"/data/mobile.json":"/data/site.json")');
-});
-
 test('页面内联数据里的根绝对资源路径同样改写，并按解码后的路径判断文件', t => {
   const root = site(t);
   addFile(root, join('_next', 'static', 'chunks', 'app', 'templates', '[id]', 'live', 'page-abc.js'));
@@ -120,6 +91,12 @@ test('页面内联数据里的根绝对资源路径同样改写，并按解码�
     '<script src="/page-mirror/sites/demo/_next/static/chunks/app/templates/%5Bid%5D/live/page-abc.js"></script>' +
     '<script>fetch("/page-mirror/sites/demo/assets/font-abc.eot?#iefix");go("https://x.dev/assets/chunk-abc.js");p("./assets/chunk-abc.js")</script>';
   assert.equal(rewriteHtmlAssetTokens(html, options(root)), expected);
+  // Next.js <Image> 预渲染的优化地址改指原图：优化接口是服务端路由，静态托管没有。
+  const images = '<img srcSet="/_next/image?url=%2Fsoc2-logo.png&amp;w=32&amp;q=75 32w, ' +
+    '/_next/image?url=%2Fmissing.png&amp;w=48&amp;q=75 48w" src="/_next/image?url=%2Fsoc2-logo.png&amp;w=640&amp;q=75">';
+  const unoptimized = '<img srcSet="/page-mirror/sites/demo/soc2-logo.png 32w, ' +
+    '/_next/image?url=%2Fmissing.png&amp;w=48&amp;q=75 48w" src="/page-mirror/sites/demo/soc2-logo.png">';
+  assert.equal(rewriteHtmlAssetTokens(images, options(root)), unoptimized);
   // Web App Manifest 的图标路径同理：只改写站点内确实存在的文件。
   const manifest = '{"icons":[{"src":"/soc2-logo.png"},{"src":"/missing-192.png"}]}';
   assert.equal(rewriteHtmlAssetTokens(manifest, options(root)),

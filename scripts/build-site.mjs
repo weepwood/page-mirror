@@ -6,7 +6,7 @@ import { loadSources, root } from './mirror-config.mjs';
 import { shouldPublish } from './site-assets.mjs';
 import { buildSitemap, resolveHomepage } from './sitemap.mjs';
 import { rewriteInlineStyleAssetUrls } from './rewrite-inline-assets.mjs';
-import { collectExternallyHostedPaths, rewriteJsAssetUrls, rewriteHtmlAssetTokens, rewriteRuntimeConfigUrls } from './rewrite-runtime-assets.mjs';
+import { rewriteJsAssetUrls, rewriteHtmlAssetTokens, rewriteRuntimeConfigUrls } from './rewrite-runtime-assets.mjs';
 
 const out = resolve(root, '.site-build');
 const registryPath = resolve(root, 'sites/registry.json');
@@ -33,10 +33,7 @@ function runNpm(args, cwd) {
     execFileSync('npm', args, { cwd, stdio: 'inherit' });
   }
 }
-function rewriteLocalAssetUrls(siteRoot, sitePrefix, ownOrigin) {
-  // Collected before any page is rewritten, from the absolute URLs the pages carry
-  // on origins other than the site's own.
-  const externallyHosted = collectExternallyHostedPaths(siteRoot, ownOrigin);
+function rewriteLocalAssetUrls(siteRoot, sitePrefix) {
   function visit(dir) {
     for (const ent of readdirSync(dir, { withFileTypes: true })) {
       const abs = join(dir, ent.name);
@@ -74,7 +71,7 @@ function rewriteLocalAssetUrls(siteRoot, sitePrefix, ownOrigin) {
       } else {
         // 动态 import、fetch 以及 webpack / Vite 运行时里的资源地址只存在于分块内部；
         // 仅改写站点内确实存在的文件与框架运行时签名，其余字符串保持原样。
-        output = rewriteJsAssetUrls(input, { siteRoot, sitePrefix, externallyHosted });
+        output = rewriteJsAssetUrls(input, { siteRoot, sitePrefix });
       }
       if (output !== input) writeFileSync(abs, output);
     }
@@ -123,7 +120,7 @@ for (const site of registry.sites) {
   } else {
     copyStatic(path, dest);
     const sitePrefix = new URL(homepage).pathname.replace(/\/+$/, '') + '/sites/' + site.slug + '/';
-    rewriteLocalAssetUrls(dest, sitePrefix, new URL(site.sourceUrl).origin);
+    rewriteLocalAssetUrls(dest, sitePrefix);
   }
   if (!existsSync(join(dest, 'index.html'))) throw new Error('站点缺少 index.html：' + site.slug);
   built++;

@@ -54,3 +54,10 @@ MIRROR_PORT=<端口> node validate.mjs
 - 统一仓库：`weepwood/page-mirror` → `sites/shaders/`
 - 状态：`review`（尚未完成逐屏对照验收）
 - 原仓库保留历史；迁入后的改动请在本仓库 `sites/shaders/` 内进行。
+
+## 线上加载修复（2026-12-20）
+
+- 症状：打开后地址栏被改写到仓库根站点 `https://weepwood.github.io/`，部分图片 404。
+- 原因：Nuxt 运行时配置里的路由基准是 `baseURL:"/"`；分块里的 `/images/…`、`/testimonials/…`、`/icon.svg` 等地址在仓库子路径下解析到域名根。
+- 处理：统一仓库构建期改写 `baseURL`、字面量与模板目录前缀，本目录源码未改动。
+- 已知差异：`_nuxt/builds/meta/*.json`、`api/v`、`api/geo` 不在快照内，Nuxt 会在控制台报 “Error fetching app manifest”，不影响渲染。页面经 `static.shaders.com` 引用的图片由原站代码拼接 CDN 地址，继续走真实 CDN，不使用本地副本；移动端的 `*-mobile.webp` 在上游 CDN 已是 404，原站同样不显示。`clerk.shaders.com` 鉴权接口返回 400。

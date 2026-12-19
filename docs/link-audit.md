@@ -15,10 +15,10 @@
 | 扫描站点 | 31 |
 | 扫描 HTML 文件 | 161 |
 | 根绝对路径引用（含重复） | 17798 |
-| ├ 站内路由，快照未收录 | 822 |
+| ├ 站内路由，快照未收录 | 799 |
 | ├ 快照本身缺失的资源 | 7 |
 | ├ 本地存在但仍是根绝对路径 | 0 |
-| └ 已适配（含 URL 编码路径） | 16969 |
+| └ 已适配（含 URL 编码路径） | 16992 |
 | 本地相对资源缺失 | 0 |
 | 存在根绝对引用的站点 | 12 |
 
@@ -26,7 +26,7 @@
 
 | 站点 | 状态 | HTML | 根绝对引用 | 站内路由 | 缺失资源 | 已适配 | 本地存在可改 | 本地相对资源缺失 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `arc-crm` | review | 2 | 29 | 23 | 2 | 4 | 0 | 0 |
+| `arc-crm` | review | 2 | 29 | 0 | 2 | 27 | 0 | 0 |
 | `arclight` | review | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
 | `artcraft-apps` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `bencho` | review | 1 | 141 | 141 | 0 | 0 | 0 | 0 |
@@ -90,7 +90,6 @@
 
 - 已适配（含编码路径）：`/page-mirror/sites/arc-crm/_next/static/chunks/app/templates/%5Bid%5D/live/page-e0dec56806ee8ecf.js`、`/page-mirror/sites/arc-crm/_next/static/chunks/app/templates/%5Bid%5D/page-97063ddb57d26ddc.js`、`/page-mirror/sites/arc-crm/_next/static/chunks/app/templates/%5Bid%5D/preview/page-a7ee24225d8504da.js`
 - 快照缺失资源：`/manifest.webmanifest`
-- 站内路由：`/_next/image?url=%2Fmedia%2Fpeople%2Ftyler-hayes.jpg&w=3840&q=75`、`/_next/image?url=%2Fmedia%2Fpeople%2Fryan-sullivan.jpg&w=3840&q=75`、`/_next/image?url=%2Fmedia%2Fpeople%2Fsofia-ramirez.jpg&w=3840&q=75`
 
 ### `pnpm-io`（22 处）
 

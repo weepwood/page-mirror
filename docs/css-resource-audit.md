@@ -7,4 +7,6 @@
 - `root-missing`：根路径引用的资源不存在，可能属于未抓取资源或动态接口；需要逐站分析。
 - `npm run audit:css -- --check`：仅对可以确定的 `root-fixable` 返回失败。缺失资源须人工核查，避免对不完整的历史快照误判并中断全部发布。
 
+解析规则：带 `/page-mirror/` 前缀的 URL 按构建产物根目录解析（与链接审计一致）；HTML 内联 `style` 与 `<style>` 中的引用先还原 HTML 实体（如 `&quot;`、`&#x27;`）；`<script>` 正文以及 `url(%23id)` 这类文档内片段引用不参与比对，避免把已发布的 Next.js 资源和保存页面里的转义引号误报为缺失。
+
 GitHub Pages 发布工作流对偶发 artifact 元数据读取失败增加了一次延时重试，保留现有产物，不重复打包。若仍失败，查看对应 Actions deploy job 日志；不要把 validate 成功误称为部署成功。

@@ -7,13 +7,23 @@ import { root } from './mirror-config.mjs';
 const URL_REF = /url\(\s*(?:(["'])(.*?)\1|([^)"']*))\s*\)/gi;
 const STYLE_BLOCK = /<style\b[^>]*>([\s\S]*?)<\/style\s*>/gi;
 const STYLE_ATTRIBUTE = /\bstyle\s*=\s*(["'])([\s\S]*?)\1/gi;
+// Inline JSON/HTML strings inside scripts are data, never CSS (same guard as audit-links.mjs).
+const SCRIPT_BLOCK = /(<script\b[^>]*>)[\s\S]*?(<\/script\s*>)/gi;
 const CSS_COMMENT = /\/\*[\s\S]*?\*\//g;
 const ASSET_EXT = /\.(?:css|js|png|jpe?g|svg|webp|avif|gif|ico|woff2?|ttf|otf|eot|wasm|glb|bin|dds|ktx2?|mp4|webm|mp3)$/i;
+const OWN_PREFIX = '/page-mirror/';
 
 function inside(parent, child) { return child.startsWith(parent + sep) || child === parent; }
+// Entity-escaped quotes are ordinary inside the style attributes of saved HTML pages.
+function decodeEntities(value) {
+  return value.replace(/&quot;/gi,'"').replace(/&#(?:0*39|x27);/gi,"'")
+    .replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&amp;/gi,'&');
+}
 function splitUrl(value) {
-  const raw = value.trim();
-  if (!raw || /^(?:data:|blob:|https?:|\/\/|#)/i.test(raw) || raw.startsWith('var(')) return null;
+  let raw = value.trim();
+  if (raw.length > 1 && (raw[0] === '"' || raw[0] === "'") && raw.at(-1) === raw[0]) raw = raw.slice(1, -1);
+  // %23 is an HTML-escaped "#": a clip-path/paint fragment inside the same document.
+  if (!raw || /^(?:data:|blob:|https?:|\/\/|#|%23)/i.test(raw) || raw.startsWith('var(')) return null;
   const clean = raw.split(/[?#]/)[0];
   try { return decodeURIComponent(clean); } catch { return clean; }
 }
@@ -45,21 +55,25 @@ export function scanCssAssets(buildRoot) {
       let values=[];
       if (ext==='.css') values=urls(source);
       else {
-        for (const match of source.matchAll(STYLE_BLOCK)) values.push(...urls(match[1]));
-        for (const match of source.matchAll(STYLE_ATTRIBUTE)) values.push(...urls(match[2]));
+        const markup=source.replace(SCRIPT_BLOCK,'$1$2');
+        for (const match of markup.matchAll(STYLE_BLOCK)) values.push(...urls(match[1]).map(decodeEntities));
+        for (const match of markup.matchAll(STYLE_ATTRIBUTE)) values.push(...urls(match[2]).map(decodeEntities));
       }
       for (const value of values) {
         const path=splitUrl(value);
         if (!path) continue;
         references++;
-        const target=path.startsWith('/') ? resolve(siteRoot,path.slice(1)) : resolve(dirname(file),path);
+        // Already-published repository sub-paths resolve from the build root, the
+        // same way audit-links.mjs reads its /page-mirror/ prefix.
+        const own=path.startsWith(OWN_PREFIX);
+        const target=own ? resolve(buildRoot,path.slice(OWN_PREFIX.length)) : path.startsWith('/') ? resolve(siteRoot,path.slice(1)) : resolve(dirname(file),path);
         if (!inside(siteRoot,target)) continue;
         if (!existsSync(target)) {
           // Root paths may represent upstream dynamic endpoints or un-captured
           // resources; report as findings but don't silently rewrite them.
           const category=path.startsWith('/') ? 'root-missing' : 'relative-missing';
           problems.push({file:relative(buildRoot,file).replaceAll('\\','/'),url:value,category});
-        } else if (path.startsWith('/')) {
+        } else if (path.startsWith('/')&&!own) {
           problems.push({file:relative(buildRoot,file).replaceAll('\\','/'),url:value,category:'root-fixable'});
         }
       }

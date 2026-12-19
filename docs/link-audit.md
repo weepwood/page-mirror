@@ -88,7 +88,7 @@
 
 ### `arc-crm`（29 处）
 
-- 已适配（含编码路径）：`/_next/static/chunks/app/templates/%5Bid%5D/live/page-e0dec56806ee8ecf.js`、`/_next/static/chunks/app/templates/%5Bid%5D/page-97063ddb57d26ddc.js`、`/_next/static/chunks/app/templates/%5Bid%5D/preview/page-a7ee24225d8504da.js`
+- 已适配（含编码路径）：`/page-mirror/sites/arc-crm/_next/static/chunks/app/templates/%5Bid%5D/live/page-e0dec56806ee8ecf.js`、`/page-mirror/sites/arc-crm/_next/static/chunks/app/templates/%5Bid%5D/page-97063ddb57d26ddc.js`、`/page-mirror/sites/arc-crm/_next/static/chunks/app/templates/%5Bid%5D/preview/page-a7ee24225d8504da.js`
 - 快照缺失资源：`/manifest.webmanifest`
 - 站内路由：`/_next/image?url=%2Fmedia%2Fpeople%2Ftyler-hayes.jpg&w=3840&q=75`、`/_next/image?url=%2Fmedia%2Fpeople%2Fryan-sullivan.jpg&w=3840&q=75`、`/_next/image?url=%2Fmedia%2Fpeople%2Fsofia-ramirez.jpg&w=3840&q=75`
 

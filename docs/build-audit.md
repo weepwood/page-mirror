@@ -8,7 +8,7 @@
 
 | 指标 | 数值 |
 | --- | ---: |
-| 文件总数 | 4099 |
+| 文件总数 | 4101 |
 | 产物总体积 | 235.5 MB |
 | 根目录文件体积 | 53.8 KB |
 | 已发布站点 | 31 |
@@ -33,7 +33,7 @@
 | `opencode-data` | 20 | 5.1 MB |
 | `filament` | 5 | 4.2 MB |
 | `arclight` | 223 | 3.5 MB |
-| `pnpm-io` | 45 | 2.9 MB |
+| `pnpm-io` | 47 | 2.9 MB |
 | `opencode-data-zh` | 8 | 2.6 MB |
 | `kestrel-review` | 67 | 2.1 MB |
 | `zhheo-blog` | 66 | 1.8 MB |
@@ -42,7 +42,7 @@
 | `railcode` | 30 | 1.5 MB |
 | `inftab-app` | 88 | 1.2 MB |
 | `ccunpacked` | 29 | 880.2 KB |
-| `google-homepage` | 22 | 534.5 KB |
+| `google-homepage` | 22 | 534.8 KB |
 | `outlier-portfolio` | 1 | 311.1 KB |
 | `zcode-website` | 3 | 108.3 KB |
 | `feralui` | 9 | 58.1 KB |

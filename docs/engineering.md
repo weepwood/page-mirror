@@ -62,6 +62,8 @@
 ## 决议与边界
 
 - 镜像 HTML 保持 1:1 原样，站内导航不自动改写；第三方外链只登记、不拦截。
+- 构建期只改写**站点内确实存在**的资源地址：HTML 属性、内联 CSS、Web App Manifest 图标、分块内的根绝对字面量，以及 webpack / Vite / Astro / Nuxt 运行时路径的确切签名（`scripts/rewrite-runtime-assets.mjs`）。`index.txt` 这类框架常量、带查询串的字面量、Nuxt 自行拼接前缀的 `_nuxt/builds/`，以及页面经**其他域名**绝对 URL 引用的路径（原站代码在运行时拼接 CDN 地址，同一条件表达式的另一分支同理）都不改写。
+- SPA 路由基准（React Router 的 `basename` / `history`）不做通用改写：通用改写会破坏 HashRouter 应用（如 planes-react），因此按站点就地修补并记入该站 README（先例：Arclight 的 hydration 修复）。
 - 报告文件自动生成，人工结论写进站点 README，不写进报告。
 - `.gitattributes` 统一 LF、`.editorconfig` 统一缩进与 UTF-8，避免跨平台换行噪音。
 - 每轮较大改动前创建 `backup/before-<主题>-<日期>` 分支，指向改动前的 HEAD，便于回退。

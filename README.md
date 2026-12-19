@@ -16,6 +16,7 @@ https://weepwood.github.io/page-mirror/
 - scripts/import-mirrors.mjs：克隆公开源仓库并复制完整代码、记录迁移 SHA。
 - scripts/build-site.mjs：按站点类型独立构建，输出 .site-build/；支持 `--only=<slug>` 只重建单个站点。
 - scripts/site-assets.mjs：发布过滤与敏感文件规则，供导入器和构建脚本共用。
+- scripts/rewrite-runtime-assets.mjs：构建期改写分块内部、页面内联数据与框架运行时里的资源地址，只处理站点内确实存在的文件；供 build-site.mjs 调用。
 - scripts/registry-rules.mjs：站点清单校验的单一真源，供校验脚本与测试共用。
 - scripts/scan-utils.mjs：产物遍历、HTML 收集与体积格式的共享实现，供三份审计复用。
 - scripts/preview.mjs：本地模拟 GitHub Pages 子路径的零依赖预览服务（`npm run preview`）。
@@ -26,7 +27,7 @@ https://weepwood.github.io/page-mirror/
 - scripts/sitemap.mjs：从 registry 生成 sitemap.xml，仅收录产物中真实存在的站点，URL 基准取 package.json 的 `homepage`。
 - index.html / 404.html / robots.txt / favicon.svg：站点目录与全局发布页面。
 - .node-version / .editorconfig / .gitattributes：Node 版本、编辑器与换行规范的单一真源。
-- tests/：清单规则、发布过滤、首页与全局页面、sitemap 与链接扫描测试。
+- tests/：清单规则、发布过滤、首页与全局页面、sitemap、链接扫描与运行时资源地址改写测试。
 - docs/link-audit.md：链接健康基线报告（自动生成，请勿手改）。
 - docs/external-assets.md：第三方外链资源清单（自动生成，请勿手改）。
 - docs/build-audit.md：发布产物体检报告（自动生成，请勿手改）。
@@ -120,11 +121,15 @@ https://weepwood.github.io/page-mirror/
 
 基线（2026-11-08）：2442 个文件 / 152.0 MB / 23 个站点，18 组重复内容约 1.3 MB，错误 0、提示 0。重复资源多为各镜像自带的同一份脚本或贴图，按 1:1 独立原则不在构建期合并。
 
-第二批导入后（2026-12-20）：4099 个文件 / 235.5 MB / 31 个站点，46 组重复内容约 3.9 MB，错误 0、提示 0。
+第二批导入后（2026-12-20）：4101 个文件 / 235.5 MB / 31 个站点，46 组重复内容约 3.9 MB，错误 0、提示 0。
 
 ## 链接策略
 
-镜像快照通常只收录原站首页，站内导航仍指向原站根路径。经确认，**不自动改写镜像 HTML**：构建脚本只把本地确实存在的根绝对资源重写为相对路径，其余引用统一登记在自动生成的 [链接健康报告](docs/link-audit.md)。
+镜像快照通常只收录原站首页，站内导航仍指向原站根路径。经确认，**不自动改写镜像 HTML**（站内导航保持原样）：构建脚本只把本地确实存在的根绝对资源改写为相对路径，其余引用统一登记在自动生成的 [链接健康报告](docs/link-audit.md)。
+
+资源地址还会藏在构建产物内部：动态 `import`、`fetch()`、分块里的图片路径，以及 webpack 公共路径、Vite 预加载助手、Astro island 的 `component-url` / `renderer-url`、Nuxt 运行时配置和 Web App Manifest 的图标路径。它们在 Pages 上同样解析到域名根而 404，且不体现在 HTML 属性里，链接报告看不到。`scripts/rewrite-runtime-assets.mjs` 在构建期把这类地址改写到 `/page-mirror/sites/<slug>/`，规则一律保守：普通字面量必须是站点内确实存在的文件，Next.js 自身的 `index.txt` 常量、Nuxt 自行拼接前缀的 `_nuxt/builds/` 不改写；页面经**其他域名**的绝对 URL 引用的路径由原站代码在运行时拼接 CDN 地址，分块里的同一路径（及其条件分支的另一支）保持原样；框架规则只匹配生成代码的确切签名。
+
+2026-12-20 的线上浏览器实测发现 8 个既有站点加载不完整：`arc-crm`、`bencho`、`ccunpacked`、`railcode`、`shaders` 由上述规则修复；`chaz-5310`、`icon-museum`、`pnpm-io` 另有路由基准问题——SPA 路由按域名根匹配，落到应用自己的 404 页——在各自的分块里就地改了 `history` / `basename` 基准（与 Arclight 的做法一致，详见各站 README）。`pnpm-io` 还补录了快照缺失的两份 `docs-data/*.json`。
 
 基线（2026-11-08）：636 处根绝对引用中 543 处为快照未收录的站内路由、6 处为上游快照缺失资源、87 处已适配，本地相对资源缺失 0。第二批导入后（2026-12-20）为 17798 处，其中站内路由 822、上游快照缺失资源 7、已适配 16969，本地相对资源缺失仍为 0。具体数字随产物变化，以报告为准；逐站处理规则见 [验收 SOP](docs/acceptance.md)。点击这类路由会落到自定义 404 页，页面会按请求路径推荐对应镜像的首页，而不是让访问者停在空白错误页。
 

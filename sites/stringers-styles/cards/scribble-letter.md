@@ -1,0 +1,10 @@
+# Scribble Letter — "a tangle of black crayon line, smoothed out into a letter"
+**Pick it when** a quiet, talk-first app wants to feel human and unpolished : reflective conversations, weekly summaries written to one person, quiet progress pages, privacy pages.
+
+- **Ground.** Light-led: warm bone `#F1F0EC`. One flat field per screen fills the upper half and the reading page rises over it: lavender `#CDCBF0`, putty `#CEC4B8`, mint `#9EDA9E` kept for insight panels. Reading sheets off-white `#FEFDF9`. Dark: soft black `#12110D`, raised capsules `#232220`; fields stay fully saturated.
+- **Text.** Near-black `#121110` ink, `#646370` secondary, `#AFADA9` hints. Dark: `#F1F0EC` / `#A9A7A2` / `#706F6D`.
+- **Colour.** No interface accent. Colour arrives only as flat fields; a small periwinkle `#7B76D6` fills the round voice key and the sparkle glyph. Figures are pure ink `#000000`.
+- **Type.** One plain neo-grotesk in sentence case; every headline ends with a full stop: Semibold 34 with leading 1.05; body Regular 17 at a generous 1.4; a Medium 13 date line above a headline. Replies are bare paragraphs; the person's own lines sit in r22 grey capsules on the right. Chinese: PingFang SC Semibold headlines with the full stop, Regular body.
+- **Shape & depth.** Figures are one continuous 4 pt black crayon stroke with a slightly rough, wobbly edge: coils, knots, a flower that unwinds. A written summary sits on an r12 sheet with a 1.5 pt black outline, signed with a dash and a name. Insight panels are r4 mint panels holding a dot grid where two dots are joined by a ringed line. Round 40 pt keys: a white back disc, an outlined sparkle disc. No shadows, no gradients.
+- **Emphasis device.** (1) The tangle: one scribbled figure per screen on its coloured field, looser on each later screen. (2) The outlined, signed sheet.
+- **Never.** Filled or shaded illustrations; thin or perfectly smooth lines; capsules for both voices; coloured buttons; two field hues on one screen; display faces with quirks.

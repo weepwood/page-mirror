@@ -1,0 +1,10 @@
+# Sunrise Cutout — "a paper sun rising over every card"
+**Pick it when** the product guides people through short daily sessions and should feel warm, unhurried and a little funny: routines, guided content, check-ins, onboarding, kids' and family tools, course libraries.
+
+- **Ground.** Light-led: warm off-white canvas `#FAF6F3`, cards `#FFFFFF`, search well `#F2EEEB`. A sunny backdrop `#FFE14F` may sit behind a welcome or empty screen only. Dark (evening contexts): deep night navy `#050726`, panels `#21244E`, raised `#32365D`, hairline `#484D6F`.
+- **Text.** Warm charcoal, never pure black. Light: `#3A3938` / `#7A7876` / `#A9A8A8`, divider `#ECE7E3`. Dark: `#FFFFFF` / `#B9BBD6` / `#7F83A6`.
+- **Colour.** Sun orange `#FF7E1D` and marigold `#FFB700` own the hero cutouts and one key word per title. Category tiles take one flat hue each: dusk violet `#5431A5`, rose `#CB87B2`, cobalt `#3A70C8`, sky `#00A4FF`. The primary action is a single cobalt capsule; selection is a charcoal capsule with white text.
+- **Type.** A friendly humanist sans with round bowls. Titles Bold 24–30, tight leading; one key word in sun orange. Card titles Bold 17, meta Regular 13 with tiny outline glyphs. Numerals proportional and plain. Chinese: PingFang SC Semibold titles with the key word in orange, Regular body at 1.5 line height; never Heavy.
+- **Shape & depth.** Cards radius 18–22 with a soft wide shadow (y 6, blur 20, 8 %). Category tiles radius 14 in a two-column grid. Illustrations are **flat cutouts**: overlapping arcs, hills and circles in two or three tones, no outlines, cropped hard by the card edge.
+- **Emphasis device.** (1) The cutout horizon: a bold flat orange disc rising over layered marigold arcs, filling the top half of the hero card with crisp hard-cropped geometry. (2) Each category tile carries its own simple two-tone geometric cutout shape bleeding off one corner.
+- **Never.** Cartoon character faces or mascots; gradients or glows inside cutouts; outlined line-art; neon or electric hues; pure white canvas; dense tables; sun orange on body text.

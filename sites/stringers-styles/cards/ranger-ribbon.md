@@ -1,0 +1,10 @@
+# Ranger Ribbon — "pine-green fields, tracked capitals, a folded ribbon over bronze hexagons"
+**Pick it when** the interface should feel like a field handbook handed out at a trailhead: discovery, identification, collecting, fresh-air progress, earned ranks, set challenges — quiet, leafy and a little ceremonial, with white reading sheets for the facts.
+
+- **Ground.** Upper halves are flat pine green `#3C8A61`; a deeper band `#225C44` holds the top title and a mid band `#2B7353` separates sections. Fact sheets below are white `#FFFFFF` with section labels in green. Dark: page `#10201A`, bands `#1B3A2C` / `#24503B`, sheets `#1F2A22`.
+- **Text.** On green: white `#FFFFFF` and pale leaf `#CFE6D6` for secondary lines. On white: titles `#2A2A2A` at Regular 26, body `#3A3A3A`, italic secondary names `#555555`, section labels `#3C8A61`.
+- **Colour.** Only greens plus one bronze: leaf `#8FBF76`, lime tag `#6DB33F` (white capitals inside), action green `#3FA66A` for the single wide capsule. Earned items are bronze hexagons `#9A6A42` with a darker rim `#5E3A20` and a warm highlight `#C99A6A`; not-yet-earned slots are dotted white hexagon outlines. Pictures stay full-colour in circles or full-width frames.
+- **Type.** A humanist sans in two voices: headings and labels as capitals tracked +12% (Medium 15–17), reading text in sentence case Regular 15. Chinese: PingFang SC Medium for capital-style headings with +6% tracking, Regular for reading.
+- **Shape & depth.** A folded ribbon banner — a flat green strip with notched tail ends and a darker fold — titles each earned section. Choice keys are white r4 tags with green capitals. Pictures sit in 88 pt circles in rows of three. No shadows; depth comes from band tones.
+- **Emphasis device.** (1) Folded ribbon over a row of bronze hexagons. (2) Tracked green-band capitals above white fact sheets.
+- **Never.** Bright grass or neon greens; a second accent hue beside bronze; rounded floating cards; gradients on bands; playful outline icons.

@@ -1,0 +1,10 @@
+# Cloudbank Indigo — "a midnight slab rising through daylight blue and white mist"
+**Pick it when** the content is a guided programme taken one quiet sitting at a time: multi-day paths, slow learning, long-form practice, anything where today has exactly one next move.
+
+- **Ground.** Two fields. In use: midnight indigo falling `#1A2E52` → `#182040` → `#10142A`, row cards `#212A50`, a floating dock `#222A3C`. For covers, recaps and people: a daylight stage `#2A5C9C` → `#4080B4` → `#6AA6CA` ending in a soft white cloudbank `#E8EEE8` across the bottom fifth. Light appearance: page `#EEF3F8`, cards white, stage unchanged.
+- **Text.** White `#FFFFFF`, then `#A6ACB5`, then `#6F7A90`; ink `#1E2430` on white cards; hairlines white at 8 %.
+- **Colour.** Mint `#7FE1DF` for small marks only: the progress label, a 2 pt progress bar, a "new" tag; never a button fill. One moulded object in cobalt `#3252DE` → `#4888F0` with a pale rim `#F2E6B4`. Picture tiles may be saturated; the chrome remains navy.
+- **Type.** A neutral grotesk in middle cuts (SF Pro or Helvetica Neue stand in): stage title Semibold 34 centred, slab title Medium 26, row titles Semibold 16, meta Regular 12, durations Regular 13 right-aligned, tabular. Nothing heavier than Semibold. Chinese: PingFang SC Medium for titles, Regular elsewhere.
+- **Shape & depth.** Row cards radius 6 with a 72 pt square picture flush left. One raised slab `#1C2540`, radius 4, 16 pt wider than the content on each side, with the only shadow (black 35 %, blur 24, y 12); its rows are split by hairlines and end in a duration plus a small check disc or play triangle. The dock is a 56 pt capsule with five thin glyphs and 9 pt labels, the active one on a darker pill. On the stage, white radius-8 name cards stagger in two offset stacks over ghosted cards at 15 %.
+- **Emphasis device.** (1) The overhanging slab: today's one move, wider than everything around it. (2) The moulded cobalt form floating half above the slab's top edge; on recap views, a white laurel pair around one figure.
+- **Never.** Mint buttons; two raised slabs; pure black; heavy type; gradients on cards; a second moulded object.

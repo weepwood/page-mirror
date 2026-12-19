@@ -1,0 +1,10 @@
+# Green Tape — "a strip of green tape on a black sleeve"
+**Pick it when** the product is a hands-on workbench: something is made, adjusted and saved again and again, and the interface should feel like a well-labelled tool kit rather than a showroom.
+
+- **Ground.** Dark-led: charcoal `#131313` behind every working screen, raised trays `#202221`, pressed wells `#363636`. Secondary sheets are bone paper `#F2F3ED` laid as flat strips over the charcoal, offset a few points like stacked labels. Light: bone `#F2F3ED` ground, white strips `#FFFFFF`, charcoal trays only for the working area.
+- **Text.** On charcoal `#F2F3ED` / `#ADAEA9` / `#6E6D6B`; on bone `#131313` / `#858681`; hairlines `#2C2D2B` dark, `#DCDDD6` light. On green, text is always charcoal.
+- **Colour.** One working hue: tape green `#0BC36B` (pressed `#01B35D`). It fills the main action slab, the "keep this" tag and the selected chip. One supporting ochre `#F5B800` marks a chosen tab and a small label chip. No gradients, no blue links; errors `#E5483A`, rarely.
+- **Type.** Two voices. Labels, tabs and buttons in a monospaced face, all capitals, tracked +6 %, Medium 13–17. Screen headlines in a light, thin grotesk, all capitals, 28–34 pt, which may step down the screen in a staircase. Body Regular 15. Chinese: PingFang SC Medium for labels with extra letter-spacing, Light for headlines.
+- **Shape & depth.** Nearly square: slabs and strips r2, chips r4, only one floating capsule r999 (white, charcoal text, with a round glyph). No shadows; depth comes from bone strips overlapping each other and from 1 pt borders.
+- **Emphasis device.** (1) The tape: one full-width green slab, square-cornered, with a mono capital label and a "+" or chevron; a short copy of it may sit tilted on content as a tag. (2) Label chips: small two-line tiles, short code above, big number below, in a row; the chosen one turns green.
+- **Never.** Rounded friendly faces; soft pastel fills; gradients; a second bright hue beside green; shadows; centred lowercase titles.

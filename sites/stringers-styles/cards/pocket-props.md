@@ -1,0 +1,10 @@
+# Pocket Props — "tiny glossy objects on a soft white shelf"
+**Pick it when** the product is a browsable catalogue of real-world objects and places: guides, directories, local discovery, venue or service finders, collections of outings, anything image-led with a few broad categories.
+
+- **Ground.** Light-led: plain white `#FFFFFF`, inset wells `#F7F7F7`, arrow keys `#F2F2F2`. Dark: `#121212`, raised surfaces `#222222`, wells `#1A1A1A`.
+- **Text.** Light: `#222222` / `#6A6A6A` / `#B0B0B0`, divider `#EBEBEB`. Dark: `#F7F7F7` / `#A0A0A0` / `#6A6A6A`.
+- **Colour.** The interface is colourless; pictures and props carry colour. One rose `#FF385C` (dark `#FF5A75`) for the saved mark when filled and the single primary capsule. Props use warm material tones: clay `#904C33`, sand `#DCBEAC`, sky `#BAE8F7`, sage `#E1F3DD`, each with a highlight one step lighter.
+- **Type.** A friendly geometric grotesk; SF Pro Display stands in. Section titles Semibold 20 with a round arrow key at the right; item titles Medium 15; meta Regular 13 grey with a star and a figure. Detail titles Semibold 24, centred. Chinese: PingFang SC Semibold titles, Regular meta.
+- **Shape & depth.** Soft and tactile. Image tiles radius 18, heart outline in white at the top right, small white label capsule top left. The search field is a full-width white capsule floating on a wide soft shadow (y 4, blur 18, 10 %). Category chips are raised white capsules with a smaller shadow; the selected chip looks pressed in: grey `#EBEBEB`, no shadow. Round 32 pt arrow keys sit flat.
+- **Emphasis device.** (1) Pocket props: a small glossy three-dimensional object, 28 pt in chips and up to 64 pt on summary tiles, built from two to four layered shapes with a top highlight and a soft contact shadow. One prop per category, never in list rows. (2) The selected chip is the only pressed surface on screen.
+- **Never.** Flat line glyphs mixed with props; props larger than 64 pt; hard borders on tiles; more than one rose element per screen; dark scrims except over pictures.

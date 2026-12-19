@@ -1,0 +1,10 @@
+# Spruce Didone — "a heavy serif heading on white, with a spruce-green floor below"
+**Pick it when** people browse a long catalogue of considered, costly-looking entries and come back to see how each has moved: saved searches, watched entries, records with a history, quiet weekly visits.
+
+- **Ground.** Light-led: white `#FFFFFF` page, soft grey cards `#F8F8F7` r16; a whisper-mint field `#EBF5EA` behind charts and histories. At most one section per screen is a full-width spruce floor `#023A15` with white text, never a small panel. Dark: spruce night `#031F0C`, cards `#0E2A17`, floor `#023A15` with a 1 pt edge `#4D6A57`.
+- **Text.** Light: `#100F0D` / `#6A6962` / `#A6A9AC`; hairlines `#E4E5E5`. On spruce and dark: `#FFFFFF` / `#C9D6CC`.
+- **Colour.** Spruce `#023A15` is the only strong ink: the floor, the search glyph, dots with a lime rim `#9ED67E`, and a positive change `+3,5 %` in leaf green `#1F8A3A`. State is a pair of pills: mint `#C6EFB3` with spruce text for active, black `#100F0D` with white text for closed. One salmon count pill `#F7A889` for what is new. A trend is drawn in periwinkle `#3B4FA8` inside a pale band `#C9D3F0`.
+- **Type.** A heavy thick-thin serif (Didone or Bodoni style, Bold 30–36, tight leading) for screen headings and entry names only, centred on floors and left on pages. All else is a plain grotesk: values Semibold 22, rows Medium 15, meta Regular 13 grey. Chinese: Songti SC Bold for headings if bundled, otherwise PingFang SC Semibold; reading text PingFang SC Regular.
+- **Shape & depth.** Soft cards r16 with a shadow `#000000` at 8 %, 12 blur; pills r999; a white search capsule. Histories hang on a 2 pt grey rule `#D6DCE1` with 8 pt spruce dots, dashed where older.
+- **Emphasis device.** (1) The serif heading standing alone above grotesk content. (2) The spruce floor: one full-width band that turns the page dark for one statement.
+- **Never.** Serif in reading text; spruce buttons on each row; gradients; two floors on one screen; saturated greens.

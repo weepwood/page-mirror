@@ -12,45 +12,58 @@
 
 | 指标 | 数量 |
 | --- | ---: |
-| 扫描站点 | 23 |
-| 扫描 HTML 文件 | 28 |
-| 根绝对路径引用（含重复） | 636 |
-| ├ 站内路由，快照未收录 | 543 |
-| ├ 快照本身缺失的资源 | 6 |
+| 扫描站点 | 31 |
+| 扫描 HTML 文件 | 161 |
+| 根绝对路径引用（含重复） | 17798 |
+| ├ 站内路由，快照未收录 | 822 |
+| ├ 快照本身缺失的资源 | 7 |
 | ├ 本地存在但仍是根绝对路径 | 0 |
-| └ 已适配（含 URL 编码路径） | 87 |
+| └ 已适配（含 URL 编码路径） | 16969 |
 | 本地相对资源缺失 | 0 |
-| 存在根绝对引用的站点 | 8 |
+| 存在根绝对引用的站点 | 12 |
 
 ## 逐站结果
 
 | 站点 | 状态 | HTML | 根绝对引用 | 站内路由 | 缺失资源 | 已适配 | 本地存在可改 | 本地相对资源缺失 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `arc-crm` | review | 2 | 29 | 23 | 2 | 4 | 0 | 0 |
+| `arclight` | review | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
 | `artcraft-apps` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `bencho` | review | 1 | 141 | 141 | 0 | 0 | 0 | 0 |
+| `boardui-next` | review | 120 | 17112 | 230 | 0 | 16882 | 0 | 0 |
 | `ccunpacked` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `chaz-5310` | review | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
 | `feralui` | review | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `filament` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `firewood` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `google-homepage` | review | 1 | 5 | 3 | 2 | 0 | 0 | 0 |
+| `hacktron` | review | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `holo` | building | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `icon-museum` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `inftab` | building | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `inftab-app` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `kestrel-review` | review | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `makemepulse-2019` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `mimo-rl` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `opencode-data` | review | 1 | 48 | 48 | 0 | 0 | 0 | 0 |
+| `opencode-data-zh` | review | 1 | 48 | 48 | 0 | 0 | 0 | 0 |
 | `outlier-portfolio` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `planes-react` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `pnpm-io` | review | 1 | 22 | 20 | 2 | 0 | 0 | 0 |
 | `railcode` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `shaders` | review | 1 | 37 | 37 | 0 | 0 | 0 | 0 |
+| `stringers-styles` | review | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+| `stripe-press` | review | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `weread` | building | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `zcode-website` | review | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `zhheo-blog` | review | 4 | 353 | 270 | 0 | 83 | 0 | 0 |
 
 ## 重点站点明细
+
+### `boardui-next`（17112 处）
+
+- 已适配（含编码路径）：`/page-mirror/sites/boardui-next/_next/static/css/ed5909ce29b9ad36.css`、`/page-mirror/sites/boardui-next/_next/static/chunks/webpack-65fd8780056daa46.js`、`/page-mirror/sites/boardui-next/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js`
+- 站内路由：`/page-mirror/sites/boardui-next/`
 
 ### `zhheo-blog`（353 处）
 
@@ -62,6 +75,10 @@
 - 站内路由：`/blocks/ink-bloom`、`/blocks/peek-rating`、`/blocks/load-cards`
 
 ### `opencode-data`（48 处）
+
+- 站内路由：`/zh/data/`、`/zh/data/deepseek/deepseek-v4-flash`、`/zh/data/deepseek/deepseek-v4-pro`
+
+### `opencode-data-zh`（48 处）
 
 - 站内路由：`/zh/data/`、`/zh/data/deepseek/deepseek-v4-flash`、`/zh/data/deepseek/deepseek-v4-pro`
 
@@ -79,15 +96,6 @@
 
 - 快照缺失资源：`/blog/rss.xml`、`/blog/atom.xml`
 - 站内路由：`/blog/whats-different-in-pnpm-12`、`/installation`、`/benchmarks`
-
-### `google-homepage`（5 处）
-
-- 快照缺失资源：`/_m/xjs_main.css`、`/_m/xjs_main.js`
-- 站内路由：`/advanced_search?hl=en&fg=1`、`/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com`、`/history/optout?hl=en&fg=1`
-
-### `chaz-5310`（1 处）
-
-- 站内路由：`/`
 
 ## 说明
 

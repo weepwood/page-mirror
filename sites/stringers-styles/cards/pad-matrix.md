@@ -1,0 +1,10 @@
+# Pad Matrix — "a dark grid where only the live cells light up"
+**Pick it when** the product is a grid of slots that switch on and off over time: rosters, shift boards, seat maps, availability grids, sensor or room boards, level editors, tools where rows are lanes and cells are moments.
+
+- **Ground.** Dark-led: graphite `#1F1F1F`, unlit cells `#303030`, sunken cells `#262626`, gridlines `#161616`, top and bottom chrome true black `#000000`. Light: fog `#E9E9E9`, cells `#FFFFFF`, gridlines `#CFCFCF`, chrome `#F6F6F6`.
+- **Text.** Dark: `#E6E6E6` / `#9A9A9A` / `#5A5A5A`. Light: `#1A1A1A` / `#6E6E6E` / `#A6A6A6`. Row and column labels stay small and grey.
+- **Colour.** Each lane owns one colour at two intensities: a dim tint across the lane and a lit full-intensity cell where something is happening. Orchid `#E0609F` / dim `#693651`; lime `#C8F21E` / dim `#5E7A1A`; leaf `#3DBB1E` / dim `#396A1A`; sky `#8CC8F0` / dim `#3F5C78`; lavender `#9B8CE8` for dials and level traces. One capture red `#FB2A43` only for the live capture state. Colour never appears on chrome or text.
+- **Type.** A plain geometric sans; SF Pro Text Medium 13 for labels, Semibold 15 for the screen title centred in the colour of the active lane. Values in SF Mono 11. No large display type. Chinese: PingFang SC Medium labels, Semibold title; keep labels to four characters so cells stay square.
+- **Shape & depth.** Radius zero on every cell; 1 pt gutters; square cells sized to an even column count. Toolbars are flat glyph strips. Dials are 36 pt open arcs: 3 pt grey ring `#3C3D3D`, lane-coloured value arc, value centred. No shadow, no blur, no gloss.
+- **Emphasis device.** (1) Lit cells: the active cell or cells blaze at full lane colour while the lane stays dim. (2) A thin time cursor or selection frame in white crosses the grid at the current moment.
+- **Never.** Rounded cells; gradients inside cells; shadows; colour-coded text; more than five lane colours; a big hero number; light-mode cells filled with the dim tints.

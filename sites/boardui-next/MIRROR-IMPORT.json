@@ -1,0 +1,8 @@
+{
+  "repository": "weepwood/boardui-next",
+  "branch": "main",
+  "commit": "1f4713ed0428e1f6d49b09d3e8e60e837e5da6b4",
+  "importedAt": "2026-12-20",
+  "kind": "static-build",
+  "note": "源码型项目：本地构建后迁入静态产物至站点根目录（PAGES_EXPORT=1，PAGES_BASE_PATH=/page-mirror/sites/boardui-next），原始源码保存在 reference/source/。一次性本地导入；原仓库为公开仓库。"
+}

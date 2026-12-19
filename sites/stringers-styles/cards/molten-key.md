@@ -1,0 +1,10 @@
+# Molten Key — "a dark studio lit by one molten button"
+**Pick it when** the product makes something on demand and the whole screen leads to one act of creation: generative tools, composers with a single big action, creative studios, voice capture, galleries of results.
+
+- **Ground.** Dark-led: soft black `#101012`, panels `#1C1B20`, chips and keys `#2A292E`, outline `#3A393F`. The top 160 pt of a working screen carries a faint ember haze `#3E2925` fading into the canvas. Light: warm white `#FBF8F6`, panels `#FFFFFF`, chips `#F0ECE9`, outline `#E2DCD8`.
+- **Text.** Dark: `#FFFFFF` / `#A6A5AB` / `#6C6B72`. Light: `#17161A` / `#66636B` / `#A19DA6`.
+- **Colour.** One molten gradient, never a flat accent: orange `#FE502A` through coral `#F2306E` with amber `#FFA033` flecks, mottled like heated metal. It fills the primary capsule and draws the live waveform, nothing else. A square red-orange stop mark `#FF3B1F` appears only while capturing. Result tiles are full-bleed generated colour fields.
+- **Type.** A plain grotesk, Medium and Regular: the user's own request is the largest text on screen, Medium 20, leading 1.35, white; section labels Regular 14 grey with a small disclosure arrow; chip labels Medium 13. Chinese: PingFang SC Medium for the request, Regular labels.
+- **Shape & depth.** Panels radius 18, borderless, one tone above the canvas. Chips are capsules 34 pt. Helper actions are 36 pt white discs with black glyphs at a panel's top-right. The primary capsule is full width, 52 pt, pinned above the keyboard or tab bar. No shadows; depth comes from the haze and the glow of the gradient.
+- **Emphasis device.** (1) The molten capsule: the only saturated element on a working screen. (2) The live waveform: mirrored bars in the same gradient, amber at the tips, crossing the full width while the product listens or renders.
+- **Never.** A second gradient; the gradient on text, icons or outlines; cool accent colours; flat orange buttons; glass blur; white panels in the dark appearance.

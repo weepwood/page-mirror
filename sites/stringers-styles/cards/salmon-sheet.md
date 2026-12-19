@@ -1,0 +1,10 @@
+# Salmon Sheet — "black serif on salmon paper, with one claret thread"
+**Pick it when** the content is dense, sober reading trusted for being exact: briefings, reports, research digests, figure-heavy dashboards, long text beside a table of numbers.
+
+- **Ground.** Light-led: the whole interface is salmon paper `#FFF1E5`, edge to edge, bars included; a deeper salmon `#F2DFCE` marks a lead item or a pressed row; one cool aside panel per screen may be pale sky `#CCE6FF`. No white anywhere. Dark: cocoa black `#1A1817`, lead items `#262220`, aside panel slate `#1F2C3A`.
+- **Text.** Light: `#000000` / `#33302E` / `#66605C`, hairlines `#CCC1B7`. Dark: `#FFF1E5` / `#CCC1B7` / `#8F857D`, hairlines `#3E3834`.
+- **Colour.** Ink is black. One claret `#990F3D` is the thread: the small section word above a title, the new-item dot, the selected tab underline. Links, toggles and the play control are dark teal `#0D7680`. Figures carry signs only as glyphs: up `#0A8A5E`, down `#CC0000`, never as fills.
+- **Type.** A sturdy transitional serif for everything read: the top title 22 in spaced capitals, item titles 19–22 Regular, summary lines 14 grey; never Bold (Georgia / New York stand in). A compact grotesk for apparatus: section words 11 claret, metadata 11 grey, tabular figures 12. Chinese: PingFang SC Regular for reading, Medium 11 for labels.
+- **Shape & depth.** Printed, not boxed. Pictures sit flush and square; 1 pt hairlines split items, 16 pt margins. Tables use 32 pt hairline rows with right-aligned figures and a 64 pt line chart on a faint grid. Topic shortcuts are 56 pt circular crops with a claret dot. No shadows, no radius except circles.
+- **Emphasis device.** (1) The paper: one continuous salmon sheet with no white surface. (2) The claret word: an 11 pt claret label over a large Regular serif title.
+- **Never.** White cards; bold serif; filled coloured buttons; gradients; rounded picture corners; two aside panels on a screen; claret on anything larger than a word or a dot.

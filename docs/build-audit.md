@@ -8,12 +8,12 @@
 
 | 指标 | 数值 |
 | --- | ---: |
-| 文件总数 | 2442 |
-| 产物总体积 | 152.0 MB |
-| 根目录文件体积 | 48.5 KB |
-| 已发布站点 | 23 |
-| 重复内容分组 | 18 |
-| 重复内容可复用空间 | 1.3 MB |
+| 文件总数 | 4099 |
+| 产物总体积 | 235.5 MB |
+| 根目录文件体积 | 53.8 KB |
+| 已发布站点 | 31 |
+| 重复内容分组 | 46 |
+| 重复内容可复用空间 | 3.9 MB |
 | 体积告警阈值 | 400 MB |
 
 ## 逐站点体积
@@ -21,28 +21,36 @@
 | 站点 | 文件 | 体积 |
 | --- | ---: | ---: |
 | `makemepulse-2019` | 223 | 56.1 MB |
+| `stringers-styles` | 824 | 30.4 MB |
 | `shaders` | 807 | 29.3 MB |
+| `boardui-next` | 445 | 29.0 MB |
 | `chaz-5310` | 266 | 12.5 MB |
+| `hacktron` | 83 | 11.8 MB |
 | `arc-crm` | 115 | 10.6 MB |
 | `firewood` | 49 | 9.1 MB |
 | `bencho` | 230 | 8.2 MB |
 | `planes-react` | 374 | 8.1 MB |
 | `opencode-data` | 20 | 5.1 MB |
+| `filament` | 5 | 4.2 MB |
+| `arclight` | 223 | 3.5 MB |
 | `pnpm-io` | 45 | 2.9 MB |
+| `opencode-data-zh` | 8 | 2.6 MB |
+| `kestrel-review` | 67 | 2.1 MB |
 | `zhheo-blog` | 66 | 1.8 MB |
 | `icon-museum` | 34 | 1.8 MB |
 | `mimo-rl` | 20 | 1.7 MB |
 | `railcode` | 30 | 1.5 MB |
 | `inftab-app` | 88 | 1.2 MB |
-| `ccunpacked` | 29 | 880.6 KB |
-| `google-homepage` | 22 | 535.1 KB |
-| `outlier-portfolio` | 1 | 314.7 KB |
-| `zcode-website` | 3 | 110.4 KB |
-| `feralui` | 9 | 58.7 KB |
-| `inftab` | 1 | 24.9 KB |
-| `artcraft-apps` | 1 | 20.2 KB |
-| `holo` | 1 | 17.9 KB |
-| `weread` | 1 | 948 B |
+| `ccunpacked` | 29 | 880.2 KB |
+| `google-homepage` | 22 | 534.5 KB |
+| `outlier-portfolio` | 1 | 311.1 KB |
+| `zcode-website` | 3 | 108.3 KB |
+| `feralui` | 9 | 58.1 KB |
+| `inftab` | 1 | 24.6 KB |
+| `artcraft-apps` | 1 | 20.1 KB |
+| `holo` | 1 | 17.8 KB |
+| `stripe-press` | 2 | 2.3 KB |
+| `weread` | 1 | 946 B |
 
 ## 最大的文件
 
@@ -54,31 +62,31 @@
 | `sites/opencode-data/index.html` | 2.9 MB |
 | `sites/makemepulse-2019/assets/eclosion/scene.glb` | 2.8 MB |
 | `sites/makemepulse-2019/assets/voyage/goose.jpg.dds` | 2.7 MB |
+| `sites/opencode-data-zh/index.html` | 2.0 MB |
 | `sites/makemepulse-2019/assets/adieu/new-plants-albedo.jpg.dds` | 2.0 MB |
 | `sites/makemepulse-2019/assets/adieu/plants-albedo.jpg.dds` | 2.0 MB |
 | `sites/makemepulse-2019/assets/adieu/rock-albedo.jpg.dds` | 2.0 MB |
-| `sites/makemepulse-2019/assets/adieu/tree-albedo.jpg.dds` | 2.0 MB |
 
 ## 重复内容（按可复用空间排序）
 
 | 份数 | 单份体积 | 可复用空间 | 路径 |
 | ---: | ---: | ---: | --- |
-| 76 | 5.8 KB | 434.6 KB | `sites/chaz-5310/assets/gallery/pictures/28032014.webp`、`sites/chaz-5310/assets/gallery/pictures/Image008.webp`、`sites/chaz-5310/assets/gallery/pictures/Image011.webp` 等 |
+| 76 | 5.8 KB | 434.5 KB | `sites/chaz-5310/assets/gallery/pictures/28032014.webp`、`sites/chaz-5310/assets/gallery/pictures/IMG_2306.webp`、`sites/chaz-5310/assets/gallery/pictures/IMG_2307.webp` 等 |
+| 2 | 405.7 KB | 405.7 KB | `sites/hacktron/scenes/shared/three@0.186.0/build/three.core.js`、`sites/hacktron/scenes/shared/three@0.186.0/build/three.core.min.js` |
+| 4 | 110.0 KB | 329.9 KB | `sites/arc-crm/_next/static/chunks/polyfills-42372ed130431b0a.js`、`sites/arclight/_next/static/immutable/chunks/0c0hxoamwjsbw.js`、`sites/boardui-next/_next/static/chunks/polyfills-42372ed130431b0a.js` 等 |
 | 2 | 300.2 KB | 300.2 KB | `sites/arc-crm/opengraph-image.png`、`sites/arc-crm/twitter-image.png` |
-| 3 | 54.6 KB | 109.3 KB | `sites/zhheo-blog/404/index.html`、`sites/zhheo-blog/404.html`、`sites/zhheo-blog/_not-found/index.html` |
-| 2 | 93.0 KB | 93.0 KB | `sites/zhheo-blog/index.txt`、`sites/zhheo-blog/__next._full.txt` |
-| 3 | 34.6 KB | 69.2 KB | `sites/makemepulse-2019/assets/audio/SCENE_1/IT-Leaves.mp3`、`sites/makemepulse-2019/assets/audio/SCENE_2/IT-Leaves.mp3`、`sites/makemepulse-2019/assets/audio/scene_transition.mp3` |
-| 2 | 48.2 KB | 48.2 KB | `sites/makemepulse-2019/assets/audio/SCENE_2/IT-Bird-01.mp3`、`sites/makemepulse-2019/assets/audio/SCENE_3/IT-Bird-01.mp3` |
-| 2 | 47.8 KB | 47.8 KB | `sites/makemepulse-2019/assets/audio/SCENE_2/IT-Bird-02.mp3`、`sites/makemepulse-2019/assets/audio/SCENE_3/IT-Bird-02.mp3` |
-| 2 | 47.1 KB | 47.1 KB | `sites/arc-crm/_next/static/media/6c596dfcddeca1e9-s.p.woff2`、`sites/arc-crm/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2` |
-| 2 | 41.4 KB | 41.4 KB | `sites/makemepulse-2019/assets/audio/SCENE_2/IT-Bird-03.mp3`、`sites/makemepulse-2019/assets/audio/SCENE_3/IT-Bird-03.mp3` |
-| 2 | 36.4 KB | 36.4 KB | `sites/makemepulse-2019/assets/audio/SCENE_1/IT-Liana.mp3`、`sites/makemepulse-2019/assets/audio/SCENE_2/IT-Liana.mp3` |
+| 2 | 275.7 KB | 275.7 KB | `sites/opencode-data/data/_build/assets/sprite-Chb7ocDN.svg`、`sites/opencode-data-zh/assets/sprite.svg` |
+| 3 | 125.0 KB | 250.0 KB | `sites/arclight/assets/img/11160000-1920.webp`、`sites/arclight/assets/img/11160000-2048.webp`、`sites/arclight/assets/img/11160000-3840.webp` |
+| 9 | 17.9 KB | 143.5 KB | `sites/arclight/assets/img/19556046-1080.webp`、`sites/arclight/assets/img/19556046-1200.webp`、`sites/arclight/assets/img/19556046-1920.webp` 等 |
+| 9 | 17.3 KB | 138.5 KB | `sites/arclight/assets/img/27789019-1080.webp`、`sites/arclight/assets/img/27789019-1200.webp`、`sites/arclight/assets/img/27789019-1920.webp` 等 |
+| 2 | 132.5 KB | 132.5 KB | `sites/boardui-next/404/index.html`、`sites/boardui-next/404.html` |
+| 9 | 15.7 KB | 125.2 KB | `sites/arclight/assets/img/5088236-1080.webp`、`sites/arclight/assets/img/5088236-1200.webp`、`sites/arclight/assets/img/5088236-1920.webp` 等 |
 
 ## 检查结论
 
 - 必需文件：齐备
 - 发布卫生：无违规文件
-- sitemap：23 个站点 URL / 产物 23 个站点
+- sitemap：31 个站点 URL / 产物 31 个站点
 - 错误：0
 - 提示：0
 

@@ -27,6 +27,16 @@ page-mirror 是 **唯一长期维护的源仓库**。各站点隔离在 sites/<s
 
 后续若要更新这些站点，直接修改 `sites/<slug>/`；不要改用 `--refresh`（那会按公开源重新克隆并覆盖本地改动）。
 
+## 第二批一次性导入（2026-12-20）
+
+同样经仓库所有者确认「接受公开」后，再用**本地一次性脚本**迁入 7 个仓库，站点清单增至 31 个。导入规则与上一批一致（过滤 `.git` / `.github` / `node_modules` / `dist` 与凭据文件，写入 `MIRROR-IMPORT.json` 与站点 README 的迁移记录），未改动 `mirror-sources.json`、`import-mirrors.mjs` 或 CI 工作流：
+
+- 纯静态镜像 5 个（原为私有）：`stringers-styles-mirror`、`filament-clone`、`kestrel-review-replica`、`hacktron-clone`、`opencode-data-zh`。
+- 跳转入口 1 个：`stripe-press-mirror` → `sites/stripe-press/`。Stripe Press 完整镜像 678 MB / 7873 个文件，留在用户根站点 `weepwood/weepwood.github.io`，不复制进统一仓库；跳转脚本的路径前缀改写为 `/page-mirror/sites/stripe-press`。
+- 源码型项目 1 个：`boardui-next` → `sites/boardui-next/`。以 `PAGES_EXPORT=1`、`PAGES_BASE_PATH=/page-mirror/sites/boardui-next` 本地构建，静态产物放在站点根，完整源码放在 `reference/source/`；源码仍在其独立仓库维护，本目录是对应提交的导出快照。
+- 评估后未迁入：`transitions.dev`（上游许可证禁止再分发该库本身，网站设计与标志保留所有权利，继续保持私有）；`opencode-data`（浏览器「另存为」的原始转储，已被 `sites/opencode-data/` 取代）；`artd`（开源 MIT 模板 art-design-pro 的部署副本，不是页面镜像）。
+- 迁入时的两处修正记在各站点 README 的迁移记录里：`hacktron` 的 `_build/` 移入 `reference/`，不随 Pages 发布；`opencode-data-zh` 的 `assets/shell.css` 字体路径改为相对 CSS 文件解析。
+
 ## 继续添加 mirror
 
 将已有的公开静态镜像登记到清单（不需要修改工作流）：

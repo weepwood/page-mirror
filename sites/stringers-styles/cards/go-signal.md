@@ -1,0 +1,10 @@
+# Go Signal — "black ink on the one green that means go"
+**Pick it when** the product turns one typed figure into one action: quick-entry pads, counters, tallies, scorekeeping, dashboards of a few big figures.
+
+- **Ground.** Light-led: cool grey canvas `#F0F0F0` holding white cards `#FFFFFF`; a warm putty `#E5E2DD` may replace the grey on intro screens. The entry screen of each flow is flooded edge to edge with signal green `#00E013`. Dark: true black `#000000`, cards `#161616`, inset rows `#222222`.
+- **Text.** Light: `#0F0F0F` / `#868883` / `#B5B5B5`, hairline `#E6E6E6`. Dark: `#FFFFFF` / `#9A9A9A` / `#5C5C5C`. On green, text and glyphs are always black.
+- **Colour.** Exactly one hue, used as a fill. Signal green `#00E013` floods the entry screen, closes progress rings, fills round glyph discs and draws a positive sparkline. Pressed keys on green darken to `#05C916`. Small positive figures on white use `#1EA328`. Errors `#E5383B`, rarely. Everything else is black, white and grey.
+- **Type.** A tight neo-grotesk; SF Pro Display Bold at −2 % tracking stands in. Hero figures 72–96 pt Bold with lining numerals and the unit symbol at full size; card figures 28 pt Bold; labels Medium 15; captions Regular 13. Sentence case everywhere. Chinese: PingFang SC Semibold labels, Medium body; figures stay Latin so the oversized numeral keeps its voice.
+- **Shape & depth.** Flat. Cards radius 20, no shadow or border, 12 pt apart. Buttons are solid black capsules with white Semibold text, paired at equal width; secondary capsules are `#05C916` on green or `#EFEFEF` on white. Icons sit in 40 pt circles: black disc with green glyph, or green disc with black glyph.
+- **Emphasis device.** (1) The flooded entry screen: one giant black figure, a bare keypad without key outlines, one pinned black capsule. (2) Elsewhere each card's key figure is its largest element, with one grey context line beneath.
+- **Never.** White text on green; gradients; a second accent hue; outlined buttons; card shadows; illustrations; green body text.

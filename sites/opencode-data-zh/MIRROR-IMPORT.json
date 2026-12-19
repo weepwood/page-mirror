@@ -1,0 +1,8 @@
+{
+  "repository": "weepwood/opencode-data-zh",
+  "branch": "master",
+  "commit": "20f755e28b7dac90cbe043466d244b1473081017",
+  "importedAt": "2026-12-20",
+  "kind": "static",
+  "note": "一次性本地导入；原仓库为私有，迁入公开的 page-mirror 后由本仓库维护。"
+}

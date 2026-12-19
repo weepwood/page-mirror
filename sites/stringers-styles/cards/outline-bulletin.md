@@ -1,0 +1,10 @@
+# Outline Bulletin — "a grass-green masthead over hand-outlined notices"
+**Pick it when** the product is people posting short notices to each other and words lead before pictures: community boards, classifieds, group directories, local happenings, interest circles.
+
+- **Ground.** Light-led: warm paper `#F7F5F2`; cards and sheets white `#FFFFFF`. The top bar of the main feed is a solid grass-green masthead `#47CF50`. Dark: ink `#161413`, cards `#221F1D`; the masthead stays green.
+- **Text.** Light: `#1A1918` / `#5E5852` / `#797069`. Dark: `#F7F5F2` / `#BDB6AE` / `#8A837B`. Text and glyphs on the masthead are ink, never white.
+- **Colour.** Green belongs to the masthead and one round compose key. The rest is a crayon set of flat fills behind ink text: lemon `#FFFF66`, sky `#A3E3F3`, orchid `#EA92FA`, tangerine `#F09A44`, periwinkle `#A2A4EA`. The selected filter gets a blush `#FAD2DA`. Items without a picture get a lemon banner with thick-outlined smiling shapes in the crayon set.
+- **Type.** A tight humanist grotesk in two voices: headlines ExtraBold 24 with negative tracking, lower-case as typed; body Regular 17, leading 1.4; handles and places Regular 14 grey; section headings Semibold 20. Chinese: PingFang SC Semibold headlines, Regular body.
+- **Shape & depth.** Controls are outlined in 1.5 pt ink: filter pills (36 pt capsules), buttons (radius 6 rectangles, white fill), the search field, group cards (radius 8), a date stub with a lemon tab. Feed cards are borderless white sheets, radius 16, separated by paper. Tag chips are small filled rectangles, radius 4, without outline. Pictures radius 10 with an outline. No shadows.
+- **Emphasis device.** (1) The headline: every notice opens with its heavy headline, larger than anything else in the card. (2) The crayon banner: one lemon field with outlined shapes, or a strip of five crayon stripes, across the top of a featured card.
+- **Never.** White text on green; green buttons inside cards; gradients; grey filled buttons; thin display type; more than two crayon fills per card.

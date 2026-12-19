@@ -1,0 +1,10 @@
+# Opaline Air — "frosted sheets floating in a pink-to-aqua haze"
+**Pick it when** a playful, youthful interface wants to feel soft and dreamy rather than loud: discovery hubs, small circles of people, light-hearted status pages, matching-style onboarding, collectible profile pages, playful helpers.
+
+- **Ground.** Light-led: an opaline wash, never a single hue: blush `#F8E6F7` at the top, lilac `#D8CBF1` through the middle, aqua `#C4F9FE` at the foot, with a pearly glow `#FAF5FE` behind the hero object. Content sits on frosted white sheets `#FFFFFF` at 85 % with a 1 pt iridescent rim fading pink to aqua. Dark: ink violet `#15112A` with the same wash at 25 %, sheets `#221C3A`.
+- **Text.** Warm grey-violet, never black: `#2B2530` titles, `#736660` body, `#A7A2A5` counts and hints. Dark: `#F6F0F7` / `#BDB3C9` / `#7F7590`.
+- **Colour.** The wash is the colour. One aqua key gradient `#3EE3E8` to `#8AF0FF` carries the primary capsule and the centre tab; tag pills are pale `#F6F0F7` with grey text; pastel mini-panels hold secondary entries: aqua `#C9F0F6`, lilac `#E0D6F8`, butter `#FCEFC1`.
+- **Type.** A soft round-ended grotesk: titles Bold 22, body Regular 15, counts Medium 12 in grey. Chinese: PingFang SC Semibold titles, Regular body; the iridescence carries the softness, so type stays Regular to Bold.
+- **Shape & depth.** Sheets r28 to r40 with the 1 pt rim and a soft lilac glow below (`#AEA1D8` at 20 %, blur 30). Glossy clay icons, rounded and lit from three-quarters, sit on category tiles. One crystal orb with a tilted ring may be the hero object, dotted with small coloured position points and tiny name labels. Portraits sit in 48 pt circles with a 2 pt white ring.
+- **Emphasis device.** (1) The lifted sheet: the one active item rises out of the list with an iridescent rim and glow, overhanging the margin. (2) The crystal orb as the only large picture.
+- **Never.** Flat single-hue backgrounds; black text; hard cast shadows; saturated primaries; dark as the default appearance; square corners.

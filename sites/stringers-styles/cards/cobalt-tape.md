@@ -1,0 +1,10 @@
+# Cobalt Tape — "cut-out faces stuck down with strips of cobalt tape"
+**Pick it when** a small circle tells where its members are and what they are up to, and it should feel loud, young and physical: presence screens, live arrival panels, ranked exploration, who-is-where overviews, real-world rally points.
+
+- **Ground.** Light-led: the ground is a full-bleed cartographic sheet in off-white `#F0F0EF`, mint `#C0E1BB` parks and pale blue `#85B0DC` for rivers and bays, grey labels. Exploration mode floods the whole ground cobalt-violet, `#4B44DB` to `#8F88E3`, with lit hexagon cells glowing amber `#FFC940`. Sheets white `#FBFBFE`. Dark: night ground `#10122B` with cobalt lines.
+- **Text.** Ink `#111111` / `#555866` / `#9A9DAE`. Dark: `#FFFFFF` / `#B8BBD6` / `#6E7196`.
+- **Colour.** Cobalt `#2D2BE0` (deep `#1316AA`) is the voice: tape figures, the arrival panel, the path line, the heading arrow. Signal red `#F82D1A` tape carries one shout-out line per screen. A presence green `#34C759` ring around a portrait counts hours in curved text.
+- **Type.** An ultra-condensed heavy grotesk for figures and names, Black 44 to 60, tight, printed on white tape slabs; a heavy italic grotesk in white on red tape for one-liners; body a plain grotesk Medium 15; one tracked monospaced capitals line. Chinese: PingFang SC Heavy on the tape, Medium body.
+- **Shape & depth.** Portraits are die-cut circles with a 4 pt white border and a soft under-shadow. Glossy rendered props, a heading arrow or a little building, float at 40 to 64 pt. Tape slabs are square-ended and rotated between −4° and 4°. Bottom panels are r24 cobalt gradients with a white progress bar and a round end knob. White round capsules hold tabular counts.
+- **Emphasis device.** (1) Tape: every key fact (a time, a figure, a name) printed on its own slab and stuck to the ground. (2) The portrait ring with curved, tracked text.
+- **Never.** Flat empty grounds; serif type; Light or Regular faces; more than two tape colours on one screen; square portraits.

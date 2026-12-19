@@ -1,0 +1,10 @@
+# Sunbaked Chrome — "an old desktop left out in the afternoon sun"
+**Pick it when** the product wants warmth and a little nostalgia without going childish: toys and side projects, collections, small utilities with knobs and switches, lifestyle readers, hobby dashboards, launch-week companion apps.
+
+- **Ground.** Light-led: sun-bleached cream `#FAF0E8`, panels a shade lighter `#FFFAF6`, key faces `#F3E8E2`. A black readout well `#191919` holds live values. Dark ("after hours"): cocoa black `#1E1A1B`, panels `#2A2526`, key faces `#3A3334`, readout wells stay `#000000`.
+- **Text.** Light: ink `#1E1718` / `#6D625F` / `#A89C96`. Inside readout wells: `#D2CEC8`, dimmed `#81887D`. Dark: `#F7EEE7` / `#B8ADA8` / `#7A6F6B`.
+- **Colour.** Mint `#B0E3DC` marks the pressed or active key; blush `#F2D2E1` tints a header band; sunflower `#FAC869` is reserved for one hero banner per screen, with deep cocoa `#442E0F` ink on it; coral `#CE948C` for a favourite mark. Never two pastels on one control.
+- **Type.** Screen titles in an extended black all-caps face (SF Pro Expanded Black, tracking +2 %). Labels, lists and readouts in a chunky monospace (SF Mono Bold and Medium), like an old bitmap system font. Long reading pages may switch to a high-contrast serif. Chinese: PingFang SC Heavy for titles, Medium for labels; monospace readouts stay Latin and numeric.
+- **Shape & depth.** Window chrome, not cards. Every panel and key has a 1.5 pt ink outline, radius 3, and a hard 2 pt ledge shadow `#B4ACA2` offset down-right with zero blur. Titled panels carry a solid ink title bar with reversed caps. Keys are square, joined in segmented pairs, sinking 2 pt when pressed. Dot-grille fields and bar meters are drawn in ink.
+- **Emphasis device.** (1) The one live panel gets the black readout well with mono values and a bar meter. (2) The active key fills mint and loses its ledge, physically pressed.
+- **Never.** Soft or blurred shadows; radius above 6; glass or translucency; gradients on controls; neon saturation; hairline-only buttons; SF Rounded; more than one sunflower banner per screen.

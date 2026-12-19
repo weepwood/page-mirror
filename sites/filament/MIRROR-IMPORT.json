@@ -1,0 +1,8 @@
+{
+  "repository": "weepwood/filament-clone",
+  "branch": "main",
+  "commit": "6c23179d56d7fc0eaba9a9beaed1831d2b8e4c68",
+  "importedAt": "2026-12-20",
+  "kind": "static",
+  "note": "一次性本地导入；原仓库为私有，迁入公开的 page-mirror 后由本仓库维护。"
+}

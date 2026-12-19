@@ -1,0 +1,10 @@
+# Sand Rosette — "sand-coloured wedges turning on a graphite disc"
+**Pick it when** the hero of a screen is something cyclical or proportional that people adjust by hand: a repeating week, parts of a whole, hours around a clock, rotating rosters, rhythmic routines — and the rest of the interface can stay a quiet dark workbench around that one disc.
+
+- **Ground.** Graphite `#1D1C1C` with a faint fine grain; the bezel well behind the disc is `#0A0A0A`; setting rows sit on `#252525` slabs with `#2A2929` dividers. Light: bone `#F1EDE6`, slabs `#E4DED4`, well `#D9D2C6`.
+- **Text.** Warm white `#EDE7DF`, secondary `#918C86`, labels `#746253`. Light: `#1D1C1C` / `#6B645C`.
+- **Colour.** One sand `#E8B365` fills active wedges, the chosen tab and every highlighted label; dimmed sand `#A38964` marks wedges that are set but resting. Inactive wedges are warm slate `#3B3635`. A row of small round lane dots carries an earth palette — apricot `#E89A5C`, rust `#9C4F35`, brick `#8A3A32`, umber `#6E4A3C`, slate `#4A4745`, deep teal `#2F5F5A` — and only the current lane wears its full tone. One teal `#3E8C80` square marks the centre and the active chip.
+- **Type.** A geometric humanist sans with round counters: display lines Light 28 in sand, centred; controls and section names in 10 pt capitals tracked +14%. Figures at 40 pt Light inside the disc. Chinese: PingFang SC Light for display, Regular for labels, never Semibold.
+- **Shape & depth.** A full-width disc split into equal wedges, with concentric thin rings inside it showing nested parts; fine 1 pt leader lines fan down from the disc to the lane dots. Rows are r6 slabs with steppers; the selected row is outlined 1.5 pt sand instead of filled. No shadows, no gradients except the grain.
+- **Emphasis device.** (1) The rosette: proportion shown as sand wedges on graphite. (2) Leader lines tying each lane dot to its ring.
+- **Never.** Neon or saturated hues; square grid cells as the hero; filled selected rows; more than one sand; pure black text on bone.

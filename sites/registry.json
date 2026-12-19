@@ -67,6 +67,23 @@
       ]
     },
     {
+      "slug": "boardui-next",
+      "name": "BoardUI 文档站 — 1:1 复刻",
+      "sourceUrl": "https://www.boardui.com/",
+      "description": "BoardUI 官网文档站的 1:1 复刻（Next.js 15 静态导出）：90 个组件、12 个模板与 19 种图表的文档页。",
+      "status": "review",
+      "previewPath": "sites/boardui-next/",
+      "readme": "sites/boardui-next/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/boardui-next",
+      "kind": "build",
+      "tags": [
+        "next.js",
+        "react",
+        "documentation"
+      ]
+    },
+    {
       "slug": "ccunpacked",
       "name": "Claude Code Unpacked — 静态复刻",
       "sourceUrl": "https://ccunpacked.dev/",
@@ -116,6 +133,23 @@
       ]
     },
     {
+      "slug": "filament",
+      "name": "Filament 织物实验室 — 交互镜像",
+      "sourceUrl": "https://play.liyue.io/filament/",
+      "description": "play.liyue.io/filament/ 织物实验室的 1:1 离线镜像：自包含 Three.js / WebGL 应用，贴图与音频已本地化。",
+      "status": "review",
+      "previewPath": "sites/filament/",
+      "readme": "sites/filament/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/filament-clone",
+      "kind": "snapshot",
+      "tags": [
+        "three.js",
+        "webgl",
+        "interactive"
+      ]
+    },
+    {
       "slug": "firewood",
       "name": "Firewood — Three.js 交互镜像",
       "sourceUrl": "https://screen.toys/firewood/",
@@ -145,6 +179,23 @@
       "kind": "snapshot",
       "tags": [
         "static-html",
+        "landing-page"
+      ]
+    },
+    {
+      "slug": "hacktron",
+      "name": "Hacktron — 首页静态复刻",
+      "sourceUrl": "https://www.hacktron.ai/",
+      "description": "hacktron.ai 首页 1:1 静态复刻，含 Astro 构建产物与 Three.js 场景资源。",
+      "status": "review",
+      "previewPath": "sites/hacktron/",
+      "readme": "sites/hacktron/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/hacktron-clone",
+      "kind": "snapshot",
+      "tags": [
+        "astro",
+        "three.js",
         "landing-page"
       ]
     },
@@ -212,6 +263,23 @@
       ]
     },
     {
+      "slug": "kestrel-review",
+      "name": "Kestrel Review — 交互式讲解镜像",
+      "sourceUrl": "https://demo.vibefather.ai/ba1f1e05-30e6-4ecf-9d7a-c4b6ae82366a/",
+      "description": "Kestrel Review「降噪耳机如何工作」滚动讲解页的 1:1 离线复刻（Vite 产物，另含单文件版 standalone.html）。",
+      "status": "review",
+      "previewPath": "sites/kestrel-review/",
+      "readme": "sites/kestrel-review/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/kestrel-review-replica",
+      "kind": "snapshot",
+      "tags": [
+        "interactive",
+        "static-html",
+        "static-snapshot"
+      ]
+    },
+    {
       "slug": "makemepulse-2019",
       "name": "MakeMePulse 2019 — WebGL 镜像",
       "sourceUrl": "https://2019.makemepulse.com/",
@@ -257,6 +325,23 @@
       "tags": [
         "data-viz",
         "solidstart"
+      ]
+    },
+    {
+      "slug": "opencode-data-zh",
+      "name": "OpenCode 数据页 — 本地化复刻",
+      "sourceUrl": "https://opencode.ai/zh/data",
+      "description": "opencode.ai/zh/data 数据页的另一版 1:1 复刻：提取 SSR 正文与图表 SVG，CSS、字体与 sprite 全部本地化。",
+      "status": "review",
+      "previewPath": "sites/opencode-data-zh/",
+      "readme": "sites/opencode-data-zh/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/opencode-data-zh",
+      "kind": "snapshot",
+      "tags": [
+        "data-viz",
+        "static-html",
+        "static-snapshot"
       ]
     },
     {
@@ -339,6 +424,39 @@
         "nuxt",
         "webgpu",
         "webgl"
+      ]
+    },
+    {
+      "slug": "stringers-styles",
+      "name": "Stringers Styles — 界面风格库镜像",
+      "sourceUrl": "https://stringers.io/styles/",
+      "description": "stringers.io/styles/ 移动端界面风格库页面的 1:1 离线镜像，204 张风格卡片、参考截图与 DESIGN.md 素材全部本地化。",
+      "status": "review",
+      "previewPath": "sites/stringers-styles/",
+      "readme": "sites/stringers-styles/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/stringers-styles-mirror",
+      "kind": "snapshot",
+      "tags": [
+        "static-html",
+        "gallery",
+        "static-snapshot"
+      ]
+    },
+    {
+      "slug": "stripe-press",
+      "name": "Stripe Press — 镜像入口",
+      "sourceUrl": "https://stripe.press/",
+      "description": "Stripe Press 首页镜像约 678 MB，超出统一仓库的承载范围，托管在用户根站点 weepwood.github.io；本入口仅做跳转。",
+      "status": "review",
+      "previewPath": "sites/stripe-press/",
+      "readme": "sites/stripe-press/README.md",
+      "updatedAt": "2026-12-20",
+      "sourceRepository": "weepwood/stripe-press-mirror",
+      "kind": "snapshot",
+      "tags": [
+        "redirect",
+        "landing-page"
       ]
     },
     {

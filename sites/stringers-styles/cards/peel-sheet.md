@@ -1,0 +1,10 @@
+# Peel Sheet — "everything you collect becomes a sticker"
+**Pick it when** the product turns real objects into a personal collection: scrapbooks, field guides, study decks, wish boards, show-and-tell tools.
+
+- **Ground.** Light-led: soft grey `#F4F4F4`, so white sticker borders show; conversation or reward screens may warm to a blush-to-cream wash, `#FFECE7` over `#FAF6F3`. Round keys `#FFFFFF`. Dark: `#161515`, keys `#2A2828`.
+- **Text.** Light: `#121112` / `#727170` / `#CCCAC8`. Dark: `#F6F4F3` / `#A5A2A0` / `#6B6866`.
+- **Colour.** The interface has none. Colour belongs to the one sticker in focus; every other sticker on screen is drained to grey `#B9B7B6` until selected. One marker orange `#FF8A3D` underlines the key term in a sentence. The primary capsule is black `#000000` with a white label.
+- **Type.** A chunky rounded grotesk, Heavy 34, names the item, drawn like a label sticker: dark fill, 3 pt white outline, soft shadow. A bookish serif Medium 22 sets dates and headings, centred. A plain grotesk does the rest: sentences Semibold 17, glosses Regular 15 grey. Chinese: PingFang SC Heavy for the item name with the same white outline; Medium for headings.
+- **Shape & depth.** Die-cut is the only shape idea. A sticker is an object cut along its silhouette with a 4 pt white border and a short contact shadow (y 2, blur 6, 18 %), tilted 3 to 8 degrees. Related terms float around it as pale ghost labels, white with a grey edge `#D9D7D5`, each tilted differently. A row of 28 pt grey miniatures across the top pages through the set.
+- **Emphasis device.** (1) The hero sticker: one full-colour die-cut object, 180 pt, centred, with its outlined name beneath. (2) Drained neighbours: everything not selected loses its colour.
+- **Never.** Rectangular image tiles; cards or panels behind stickers; coloured buttons; more than one full-colour sticker; stickers without the white border; tidy untilted grids of labels. If the product has no object images, build stickers from simple geometric shapes, never from emoji.

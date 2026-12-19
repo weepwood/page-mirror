@@ -1,0 +1,8 @@
+{
+  "repository": "weepwood/stripe-press-mirror",
+  "branch": "main",
+  "commit": "72bef0b52b9b5aedcf735f7ec8dfa7ef71313c89",
+  "importedAt": "2026-12-20",
+  "kind": "static",
+  "note": "一次性本地导入；原仓库为公开仓库。完整镜像托管在 weepwood.github.io 根站点，此处仅保留跳转页，跳转脚本已按 /page-mirror/sites/stripe-press/ 子路径改写路径前缀。"
+}

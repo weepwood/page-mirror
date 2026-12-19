@@ -1,0 +1,10 @@
+# Traced Figure — "an ink diagram that glows where you touch it"
+**Pick it when** the product explains or explores something visually: interactive explainers, step-by-step walkthroughs, puzzles, configurators, data stories, onboarding that teaches by doing, any screen where a figure is the main content.
+
+- **Ground.** Light-led: warm paper grey `#F4F3F1` behind full-width white sheets `#FFFFFF`. Dark: slate `#15171A`, sheets `#1F2226`, figure lines turn `#F2F2F2`.
+- **Text.** Light: `#1A1A1A` / `#6B6B6B` / `#A8A8A8`, divider `#ECECEC`. Dark: `#F2F2F2` / `#A3A7AD` / `#6C7178`.
+- **Colour.** Ink first: crisp 1.5 pt lines in `#111111`, dotted guides at 60 %. Regions take flat pastel fills, one per idea: apricot `#F9C788`, butter `#FAD978`, salmon `#F49091`, violet `#B78AFF`, neutral `#D9D9D9`. The selection colour is mint `#70DFB4` with a halo `#CAFEE8`; a correct state bar is `#D3F5DD`. Periwinkle `#597ADE` marks progress checks and one header strip per screen.
+- **Type.** A clean geometric grotesk; SF Pro Text stands in. Prompts Medium 17 centred above the figure; body Regular 15; figure labels 13 with variables in italic. Sentence case only. Chinese: PingFang SC Medium prompts, Regular body; variables and numbers stay Latin italic.
+- **Shape & depth.** Sheets radius 24, no shadow, edge to edge. Prompt bubbles are pale `#F2F7FA` with a 1 pt `#DCE6EA` border, radius 12. Figure cells inside a diagram get radius 4 and 4 pt gaps. Choice tiles are white squares radius 12 with a 1 pt border; the chosen tile fills `#EDF0FF`. Only the reply bar floats, with a soft shadow.
+- **Emphasis device.** (1) Mint halo: the active region gets a 2.5 pt mint outline, an 8 pt soft mint glow and a small round handle at one corner. (2) Everything outside the figure stays monochrome, so the pastel fills read as the content.
+- **Never.** Gradients inside figures; thick or rounded outlines; drop shadows on sheets; more than four fills in one figure; glow on anything except the selection; dark grids behind the figure; clip-art illustrations.

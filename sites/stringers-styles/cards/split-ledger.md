@@ -1,0 +1,10 @@
+# Split Ledger — "two tinted columns read straight across"
+**Pick it when** the core screen is a reference table of paired values that people read row by row without typing: unit tables, size charts, tip and split sheets, quantities against totals, before-and-after figures, any two scales that must line up at a glance.
+
+- **Ground.** The page is two full-height columns with no cards: the left column charcoal `#26272B`, the right column muted sage-slate `#7A858D` (an alternative dusk theme swaps it for mauve `#75717E`). The header strip above the columns is `#3B4048`; an edit sheet is near-black `#121214` with a black `#050405` input bar. Light: left `#D3CFCD`, right `#ECE9E4`, header `#C4BFBB`.
+- **Text.** Left figures `#F2F2F2`, right figures cream `#F1E6D0`; buttons and hints `#B8B4B0`; rows never carry labels. Light: `#26272B` left, `#4A4E55` right.
+- **Colour.** Each column owns one code colour, used only for its 3-letter heading and its marker: vermilion `#E0553A` for the left, amber `#E8A23C` for the right. The input cursor and its pin are red `#D9473B`. Dotted leaders between figures in compact rows are `#8E807D`. Nothing else is coloured.
+- **Type.** A light geometric sans (Futura-like) throughout: figures Light 22 right-aligned in the left column and left-aligned in the right column, so the pair meets at the seam; headings 17 pt capitals; section titles 13 pt capitals tracked +18%. Chinese: PingFang SC Light for figures beside Latin, Regular for headings.
+- **Shape & depth.** Rows are 52 pt tall with no dividers; the seam between columns is the only line. The column headings sit on a small arrow-tipped tab pointing across the seam. Sheets are square-cornered panels; the compact strip variant puts the two columns as two horizontal bands with heading text rotated 90°.
+- **Emphasis device.** (1) Two flat tones joined at one vertical seam. (2) One code colour per side, nowhere else.
+- **Never.** Cards or row dividers; bold figures; a third column tone; saturated fills; rounded capsules; icons in rows.

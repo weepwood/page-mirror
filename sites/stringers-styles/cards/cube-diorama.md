@@ -1,0 +1,10 @@
+# Cube Diorama — "a black display case of tiny cube-built worlds"
+**Pick it when** the product is a gallery of small worlds that people build and visit: maker communities, level and scene sharing, avatar spaces, collectible showcases, creative toys with a feed.
+
+- **Ground.** Dark leads. True black `#010101` page; tiles `#2E2E2E`; wide cards `#1A1A1A` with a hairline `#3A3A3A`. Each opened item replaces black with its own flat backdrop colour, say periwinkle `#6C79EC`, with a footer strip one step deeper `#57579F`. Light is used for tool sheets only: `#F5F5F5`, radius 20.
+- **Text.** White `#FFFFFF` / `#A8A8A8` / `#6B6B6B` on black; ink `#000000` on sheets.
+- **Colour.** The interface is colourless except one blue `#1D74FF` for links, the create key and small state pills. All other colour arrives inside the dioramas. Tool sheets carry a nine-colour tile set: `#32D78A`, `#FE6263`, `#6398FF`, `#FEA65C`, `#D065FF`, `#FFCE1C`, `#32B9D9`, `#A5DD62`, `#858585`.
+- **Type.** A soft geometric display sans with small quirks (a notched t, a single-storey a) in Semibold for titles 28 and section heads 20; a plain grotesk Regular 15 for descriptions and labels. Chinese: PingFang SC Semibold for titles, Regular elsewhere.
+- **Shape & depth.** Content is always an isometric diorama built from tiny cubes, seen from one fixed corner angle, so every item has a hexagonal silhouette. Tiles are r8 squares in rows of three with the label inside at the bottom. The bottom bar is a floating smoked capsule with three glyphs; the middle one sits in its own lighter pill. Sheet tiles are r12 squares holding one glossy 3D object over a white label.
+- **Emphasis device.** (1) The hexagonal diorama alone on its flat colour, filling the screen, chrome reduced to a close mark and a footer strip. (2) The nine-tile sheet: the only place saturated flat colour appears as interface.
+- **Never.** Flat illustrations or line icons as content; a second viewing angle; gradients on tiles; coloured page backgrounds outside an opened item; more than one blue.

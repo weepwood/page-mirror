@@ -1,0 +1,10 @@
+{
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apk": "https://stringers.io/app/android/stringers-1.0.7.apk",
+  "sha256": "0fae0381a56e70fa378dd5c31d47ac2b41722e52cb63ef0fc7e2002a0e151ad0",
+  "size": 2261319,
+  "notes": "新增 Google 登录。",
+  "min": 1,
+  "date": "2026-11-14"
+}

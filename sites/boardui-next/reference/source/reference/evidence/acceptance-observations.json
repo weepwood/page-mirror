@@ -1,0 +1,2826 @@
+{
+  "schemaVersion": 1,
+  "observations": [
+    {
+      "id": "visual-sample-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "input",
+        "checkbox",
+        "select"
+      ],
+      "scope": "1440×1000 浅色 Chromium 实测：公共画布与代表控件几何；主预览调整前的数据，不代表像素或完整视觉验收。",
+      "source": "reference/evidence/visual-sample-20261124.json"
+    },
+    {
+      "id": "direction-lab-20261124",
+      "dimension": "rtl",
+      "result": "partial",
+      "components": [
+        "button",
+        "tabs",
+        "segmented-control",
+        "slider",
+        "select",
+        "dropdown",
+        "input",
+        "radio",
+        "pagination"
+      ],
+      "scope": "本地 Edge 浅色：实际阿拉伯语 I18nProvider、方向键、指示器、图标、浮层与受控状态切换检查；尚未覆盖全部变体和跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/rtl/"
+    },
+    {
+      "id": "api-extraction-20261124",
+      "dimension": "api",
+      "result": "partial",
+      "components": [
+        "button",
+        "icon-button",
+        "button-group",
+        "close-button",
+        "checkbox",
+        "radio",
+        "switch",
+        "input",
+        "textarea",
+        "tabs",
+        "segmented-control",
+        "select",
+        "dropdown",
+        "tooltip",
+        "notification",
+        "announcement",
+        "date-picker",
+        "slider",
+        "input-otp",
+        "avatar",
+        "badge",
+        "chip",
+        "pagination",
+        "table",
+        "tree-view",
+        "breadcrumb",
+        "agent-thinking",
+        "composer-loader",
+        "composer",
+        "agent-progress",
+        "progress",
+        "meter",
+        "stat-cards",
+        "area-chart-card",
+        "line-chart-card",
+        "radar-chart-card",
+        "radial-chart-card",
+        "funnel-chart-card"
+      ],
+      "scope": "生成公共入口 API 参考并检查漂移；不代表全部兼容适配器、受控模式及导出签名已经验收。",
+      "source": "lib/docs/api-reference.generated.json"
+    },
+    {
+      "id": "basic-visual-button-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "button"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。四种变体尺寸和主预览排列与上游测量一致；按下缩放、键盘预览切换。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/button/"
+    },
+    {
+      "id": "basic-visual-icon-button-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "icon-button"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。主预览由三项改为四项，36/36/32/32px 方形尺寸；图标操作的受控回调另见按钮组示例。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/icon-button/"
+    },
+    {
+      "id": "basic-visual-close-button-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。16/20/24/32px 四尺寸和文字标签；关闭操作回调在按钮组受控示例检查。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/close-button/"
+    },
+    {
+      "id": "basic-visual-button-group-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "button-group"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。时间范围四项与官网尺寸排列相符，受控对齐/计数演示保留在独立章节。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/button-group/"
+    },
+    {
+      "id": "basic-visual-checkbox-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "checkbox"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。五种主状态的排列保留；受控选择、开关及单选联动的键盘回归。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/checkbox/"
+    },
+    {
+      "id": "basic-visual-radio-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "radio"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。三种计费选项，方向键互斥选择；小尺寸仍可由公开 API 使用。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/radio/"
+    },
+    {
+      "id": "basic-visual-switch-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "switch"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。胶囊/矩形各三尺寸，六项键盘往返和禁用检查；原站原生隐藏输入尺寸不是轨道尺寸。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/switch/"
+    },
+    {
+      "id": "basic-visual-input-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "input"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。250px 容器保留，实际内部文本区宽度与官网仍有差异；必填、描述、禁用、错误、受控输入。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/input/"
+    },
+    {
+      "id": "basic-visual-textarea-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "textarea"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。主预览404×80px文本区，与原站测量一致；必填输入、自动增高和收缩、容器宽度变化。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/textarea/"
+    },
+    {
+      "id": "basic-visual-select-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "select"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。两个100×38px触发器、10px圆角一致；选择、受控值、Escape关闭。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/select/"
+    },
+    {
+      "id": "basic-visual-tabs-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "tabs"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。本地双主题截图与方向键选中验证；官网选择器定位到空占位，几何对照尚未确认。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/tabs/"
+    },
+    {
+      "id": "basic-visual-segmented-control-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "segmented-control"
+      ],
+      "scope": "1440×1000 本地 Edge 双主题截图和官网浅色主预览抽样。三项48×28px、6px圆角；每周/月/年主预览和单选状态切换。 不代表全部状态视觉验收。",
+      "source": "reference/evidence/basic-components-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/segmented-control/"
+    },
+    {
+      "id": "basic-interaction-button-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "button"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。按下缩放恢复、键盘预览切换、按钮尺寸。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/button/"
+    },
+    {
+      "id": "basic-interaction-icon-button-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "icon-button"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。四主预览尺寸，受控按钮操作的增加计数在按钮组页验证。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/icon-button/"
+    },
+    {
+      "id": "basic-interaction-close-button-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。四主预览尺寸，受控关闭重置回调在按钮组页验证。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/close-button/"
+    },
+    {
+      "id": "basic-interaction-button-group-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "button-group"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。受控选中、键盘激活、计数及重置。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/button-group/"
+    },
+    {
+      "id": "basic-interaction-checkbox-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "checkbox"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。受控复选、键盘切换、选中状态联动。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/checkbox/"
+    },
+    {
+      "id": "basic-interaction-radio-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "radio"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。方向键互斥选择、受控选择联动。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/radio/"
+    },
+    {
+      "id": "basic-interaction-switch-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "switch"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。两种形状三尺寸的 Space 往返及禁用。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/switch/"
+    },
+    {
+      "id": "basic-interaction-input-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "input"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。受控必填/描述、禁用/错误、清除搜索。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/input/"
+    },
+    {
+      "id": "basic-interaction-textarea-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "textarea"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。必填输入、自动增高收缩及容器宽度变化。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/textarea/"
+    },
+    {
+      "id": "basic-interaction-select-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "select"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。选择价格和框架、受控值、Escape 关闭。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/select/"
+    },
+    {
+      "id": "basic-interaction-tabs-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "tabs"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。方向键选择下一选项。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/tabs/"
+    },
+    {
+      "id": "basic-interaction-segmented-control-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "segmented-control"
+      ],
+      "scope": "本地 Edge 1440×1000 浅色/深色专项通过。点击选择每月，选中语义。 尚未覆盖全部变体、指针与跨浏览器。",
+      "source": "scripts/browser-check.mjs",
+      "route": "/zh-hans/components/segmented-control/"
+    },
+    {
+      "id": "compound-visual-accordion-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "accordion"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/accordion/"
+    },
+    {
+      "id": "compound-interaction-accordion-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "accordion"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/accordion/"
+    },
+    {
+      "id": "compound-visual-activity-rings-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "activity-rings-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/activity-rings-card/"
+    },
+    {
+      "id": "compound-visual-agent-creator-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "agent-creator"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-creator/"
+    },
+    {
+      "id": "compound-interaction-agent-creator-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "agent-creator"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-creator/"
+    },
+    {
+      "id": "compound-visual-agent-limits-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "agent-limits-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-limits-card/"
+    },
+    {
+      "id": "compound-visual-agent-progress-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "agent-progress"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-progress/"
+    },
+    {
+      "id": "compound-interaction-agent-progress-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "agent-progress"
+      ],
+      "scope": "本地 Edge 双主题 aria-current 状态断言通过；非完整操作验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-progress/"
+    },
+    {
+      "id": "compound-visual-agent-thinking-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "agent-thinking"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-thinking/"
+    },
+    {
+      "id": "compound-interaction-agent-thinking-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "agent-thinking"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/agent-thinking/"
+    },
+    {
+      "id": "compound-visual-ai-chat-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "ai-chat"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/ai-chat/"
+    },
+    {
+      "id": "compound-interaction-ai-chat-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "ai-chat"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/ai-chat/"
+    },
+    {
+      "id": "compound-visual-ai-image-generation-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "ai-image-generation"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/ai-image-generation/"
+    },
+    {
+      "id": "compound-interaction-ai-image-generation-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "ai-image-generation"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/ai-image-generation/"
+    },
+    {
+      "id": "compound-visual-ai-profile-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "ai-profile"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/ai-profile/"
+    },
+    {
+      "id": "compound-interaction-ai-profile-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "ai-profile"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/ai-profile/"
+    },
+    {
+      "id": "compound-visual-area-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "area-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/area-chart-card/"
+    },
+    {
+      "id": "compound-interaction-area-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "area-chart-card"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/area-chart-card/"
+    },
+    {
+      "id": "compound-visual-bar-list-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "bar-list-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/bar-list-card/"
+    },
+    {
+      "id": "compound-interaction-bar-list-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "bar-list-card"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/bar-list-card/"
+    },
+    {
+      "id": "compound-visual-breadcrumb-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "breadcrumb"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/breadcrumb/"
+    },
+    {
+      "id": "compound-interaction-breadcrumb-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "breadcrumb"
+      ],
+      "scope": "本地 Edge 双主题 aria-current 状态断言通过；非完整操作验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/breadcrumb/"
+    },
+    {
+      "id": "compound-visual-calendar-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "calendar"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/calendar/"
+    },
+    {
+      "id": "compound-interaction-calendar-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "calendar"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/calendar/"
+    },
+    {
+      "id": "compound-visual-chat-starter-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "chat-starter"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/chat-starter/"
+    },
+    {
+      "id": "compound-interaction-chat-starter-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "chat-starter"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/chat-starter/"
+    },
+    {
+      "id": "compound-visual-color-picker-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "color-picker"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/color-picker/"
+    },
+    {
+      "id": "compound-interaction-color-picker-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "color-picker"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/color-picker/"
+    },
+    {
+      "id": "compound-visual-combo-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "combo-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/combo-chart-card/"
+    },
+    {
+      "id": "compound-visual-command-palette-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "command-palette"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/command-palette/"
+    },
+    {
+      "id": "compound-interaction-command-palette-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "command-palette"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/command-palette/"
+    },
+    {
+      "id": "compound-visual-composer-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "composer"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer/"
+    },
+    {
+      "id": "compound-interaction-composer-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "composer"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer/"
+    },
+    {
+      "id": "compound-visual-composer-attachments-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "composer-attachments"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer-attachments/"
+    },
+    {
+      "id": "compound-interaction-composer-attachments-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "composer-attachments"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer-attachments/"
+    },
+    {
+      "id": "compound-visual-composer-loader-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "composer-loader"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer-loader/"
+    },
+    {
+      "id": "compound-interaction-composer-loader-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "composer-loader"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer-loader/"
+    },
+    {
+      "id": "compound-visual-composer-panel-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "composer-panel"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer-panel/"
+    },
+    {
+      "id": "compound-interaction-composer-panel-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "composer-panel"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/composer-panel/"
+    },
+    {
+      "id": "compound-visual-context-menu-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "context-menu"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/context-menu/"
+    },
+    {
+      "id": "compound-interaction-context-menu-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "context-menu"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/context-menu/"
+    },
+    {
+      "id": "compound-visual-contributions-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "contributions-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/contributions-card/"
+    },
+    {
+      "id": "compound-visual-data-grid-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "data-grid"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/data-grid/"
+    },
+    {
+      "id": "compound-interaction-data-grid-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "data-grid"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/data-grid/"
+    },
+    {
+      "id": "compound-visual-data-table-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "data-table"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/data-table/"
+    },
+    {
+      "id": "compound-interaction-data-table-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "data-table"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/data-table/"
+    },
+    {
+      "id": "compound-visual-date-calendar-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "date-calendar"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/date-calendar/"
+    },
+    {
+      "id": "compound-interaction-date-calendar-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "date-calendar"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/date-calendar/"
+    },
+    {
+      "id": "compound-visual-date-picker-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "date-picker"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/date-picker/"
+    },
+    {
+      "id": "compound-interaction-date-picker-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "date-picker"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/date-picker/"
+    },
+    {
+      "id": "compound-visual-drawer-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "drawer"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/drawer/"
+    },
+    {
+      "id": "compound-interaction-drawer-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "drawer"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/drawer/"
+    },
+    {
+      "id": "compound-visual-dropdown-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "dropdown"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/dropdown/"
+    },
+    {
+      "id": "compound-interaction-dropdown-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "dropdown"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/dropdown/"
+    },
+    {
+      "id": "compound-visual-earnings-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "earnings-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/earnings-chart-card/"
+    },
+    {
+      "id": "compound-interaction-earnings-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "earnings-chart-card"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/earnings-chart-card/"
+    },
+    {
+      "id": "compound-visual-file-upload-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "file-upload"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/file-upload/"
+    },
+    {
+      "id": "compound-interaction-file-upload-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "file-upload"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/file-upload/"
+    },
+    {
+      "id": "compound-visual-finance-dashboard-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "finance-dashboard"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/finance/"
+    },
+    {
+      "id": "compound-interaction-finance-dashboard-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "finance-dashboard"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/finance/"
+    },
+    {
+      "id": "compound-visual-funnel-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "funnel-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/funnel-chart-card/"
+    },
+    {
+      "id": "compound-visual-heatmap-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "heatmap-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/heatmap-chart-card/"
+    },
+    {
+      "id": "compound-visual-home-dashboard-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "home-dashboard"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/dashboard/"
+    },
+    {
+      "id": "compound-interaction-home-dashboard-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "home-dashboard"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/dashboard/"
+    },
+    {
+      "id": "compound-visual-input-otp-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "input-otp"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/input-otp/"
+    },
+    {
+      "id": "compound-interaction-input-otp-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "input-otp"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/input-otp/"
+    },
+    {
+      "id": "compound-visual-line-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "line-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/line-chart-card/"
+    },
+    {
+      "id": "compound-interaction-line-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "line-chart-card"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/line-chart-card/"
+    },
+    {
+      "id": "compound-visual-marketing-dashboard-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "marketing-dashboard"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/marketing/"
+    },
+    {
+      "id": "compound-interaction-marketing-dashboard-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "marketing-dashboard"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/marketing/"
+    },
+    {
+      "id": "compound-visual-medical-profile-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "medical-profile"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/medical-profile/"
+    },
+    {
+      "id": "compound-interaction-medical-profile-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "medical-profile"
+      ],
+      "scope": "本地 Edge 双主题虚构医疗档案只读及禁用状态断言通过；未声明真实业务操作或完整交互验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/medical-profile/"
+    },
+    {
+      "id": "compound-visual-modal-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "modal"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/modal/"
+    },
+    {
+      "id": "compound-interaction-modal-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "modal"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/modal/"
+    },
+    {
+      "id": "compound-visual-most-active-days-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "most-active-days-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/most-active-days-card/"
+    },
+    {
+      "id": "compound-visual-multi-agent-chat-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "multi-agent-chat"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/multi-agent-chat/"
+    },
+    {
+      "id": "compound-interaction-multi-agent-chat-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "multi-agent-chat"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/multi-agent-chat/"
+    },
+    {
+      "id": "compound-visual-notification-center-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "notification-center"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/notification-center/"
+    },
+    {
+      "id": "compound-interaction-notification-center-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "notification-center"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/notification-center/"
+    },
+    {
+      "id": "compound-visual-number-field-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "number-field"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/number-field/"
+    },
+    {
+      "id": "compound-interaction-number-field-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "number-field"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/number-field/"
+    },
+    {
+      "id": "compound-visual-orders-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "orders-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/orders-chart-card/"
+    },
+    {
+      "id": "compound-interaction-orders-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "orders-chart-card"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/orders-chart-card/"
+    },
+    {
+      "id": "compound-visual-pagination-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "pagination"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/pagination/"
+    },
+    {
+      "id": "compound-interaction-pagination-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "pagination"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/pagination/"
+    },
+    {
+      "id": "compound-visual-popover-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "popover"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/popover/"
+    },
+    {
+      "id": "compound-interaction-popover-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "popover"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/popover/"
+    },
+    {
+      "id": "compound-visual-project-board-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "project-board"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/project-board/"
+    },
+    {
+      "id": "compound-interaction-project-board-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "project-board"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/project-board/"
+    },
+    {
+      "id": "compound-visual-radar-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "radar-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/radar-chart-card/"
+    },
+    {
+      "id": "compound-visual-radial-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "radial-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/radial-chart-card/"
+    },
+    {
+      "id": "compound-visual-revenue-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "revenue-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/revenue-chart-card/"
+    },
+    {
+      "id": "compound-interaction-revenue-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "revenue-chart-card"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/revenue-chart-card/"
+    },
+    {
+      "id": "compound-visual-sankey-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "sankey-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/sankey-chart-card/"
+    },
+    {
+      "id": "compound-visual-scatter-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "scatter-chart-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/scatter-chart-card/"
+    },
+    {
+      "id": "compound-visual-sidebar-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "sidebar"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/sidebar/"
+    },
+    {
+      "id": "compound-interaction-sidebar-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "sidebar"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/sidebar/"
+    },
+    {
+      "id": "compound-visual-sleep-score-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "sleep-score-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/sleep-score-card/"
+    },
+    {
+      "id": "compound-visual-slider-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "slider"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/slider/"
+    },
+    {
+      "id": "compound-interaction-slider-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "slider"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/slider/"
+    },
+    {
+      "id": "compound-visual-stage-bars-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "stage-bars-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/stage-bars-card/"
+    },
+    {
+      "id": "compound-visual-steps-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "steps-card"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/steps-card/"
+    },
+    {
+      "id": "compound-visual-table-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "table"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/table/"
+    },
+    {
+      "id": "compound-interaction-table-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "table"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/table/"
+    },
+    {
+      "id": "compound-visual-template-calendar-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "template:calendar"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/calendar/"
+    },
+    {
+      "id": "compound-interaction-template-calendar-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "template:calendar"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/calendar/"
+    },
+    {
+      "id": "compound-visual-template-hr-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "template:hr"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/hr/"
+    },
+    {
+      "id": "compound-interaction-template-hr-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "template:hr"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/templates/hr/"
+    },
+    {
+      "id": "compound-visual-time-field-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "time-field"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/time-field/"
+    },
+    {
+      "id": "compound-interaction-time-field-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "time-field"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/time-field/"
+    },
+    {
+      "id": "compound-visual-tooltip-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "tooltip"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/tooltip/"
+    },
+    {
+      "id": "compound-interaction-tooltip-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "tooltip"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/tooltip/"
+    },
+    {
+      "id": "compound-visual-tree-view-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "tree-view"
+      ],
+      "scope": "本地 Edge 1440×1000 双主题实际截图、布局与运行错误采样；不代表全部变体、响应式或像素验收。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/tree-view/"
+    },
+    {
+      "id": "compound-interaction-tree-view-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "tree-view"
+      ],
+      "scope": "本地 Edge 双主题 route-specific 操作或状态断言通过；完整行为、浏览器兼容性与无障碍验收仍待执行。",
+      "source": "reference/evidence/compound-visual-interaction-20261124.json",
+      "route": "/zh-hans/components/tree-view/"
+    },
+    {
+      "id": "responsive-visual-color-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "color"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/color/"
+    },
+    {
+      "id": "responsive-accessibility-color-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "color"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/color/"
+    },
+    {
+      "id": "responsive-visual-typography-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "typography"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/typography/"
+    },
+    {
+      "id": "responsive-accessibility-typography-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "typography"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/typography/"
+    },
+    {
+      "id": "responsive-visual-carousel-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "carousel"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/carousel/"
+    },
+    {
+      "id": "responsive-accessibility-carousel-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "carousel"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/carousel/"
+    },
+    {
+      "id": "responsive-interaction-carousel-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "carousel"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/carousel/"
+    },
+    {
+      "id": "responsive-visual-divider-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "divider"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/divider/"
+    },
+    {
+      "id": "responsive-accessibility-divider-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "divider"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/divider/"
+    },
+    {
+      "id": "responsive-visual-link-button-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "link-button"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/link-button/"
+    },
+    {
+      "id": "responsive-accessibility-link-button-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "link-button"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/link-button/"
+    },
+    {
+      "id": "responsive-visual-social-button-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "social-button"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/social-button/"
+    },
+    {
+      "id": "responsive-accessibility-social-button-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "social-button"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/social-button/"
+    },
+    {
+      "id": "responsive-interaction-social-button-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "social-button"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/social-button/"
+    },
+    {
+      "id": "responsive-visual-auth-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "auth-card"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/auth-card/"
+    },
+    {
+      "id": "responsive-accessibility-auth-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "auth-card"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/auth-card/"
+    },
+    {
+      "id": "responsive-interaction-auth-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "auth-card"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/auth-card/"
+    },
+    {
+      "id": "responsive-visual-web-search-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "web-search"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/web-search/"
+    },
+    {
+      "id": "responsive-accessibility-web-search-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "web-search"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/web-search/"
+    },
+    {
+      "id": "responsive-interaction-web-search-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "web-search"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/web-search/"
+    },
+    {
+      "id": "responsive-visual-task-list-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "task-list"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/task-list/"
+    },
+    {
+      "id": "responsive-accessibility-task-list-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "task-list"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/task-list/"
+    },
+    {
+      "id": "responsive-interaction-task-list-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "task-list"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/task-list/"
+    },
+    {
+      "id": "responsive-visual-questionnaire-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "questionnaire"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/questionnaire/"
+    },
+    {
+      "id": "responsive-accessibility-questionnaire-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "questionnaire"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/questionnaire/"
+    },
+    {
+      "id": "responsive-interaction-questionnaire-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "questionnaire"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/questionnaire/"
+    },
+    {
+      "id": "responsive-visual-settings-modal-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "settings-modal"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/settings-modal/"
+    },
+    {
+      "id": "responsive-accessibility-settings-modal-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "settings-modal"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/settings-modal/"
+    },
+    {
+      "id": "responsive-interaction-settings-modal-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "settings-modal"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/settings-modal/"
+    },
+    {
+      "id": "responsive-visual-search-field-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "search-field"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/search-field/"
+    },
+    {
+      "id": "responsive-accessibility-search-field-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "search-field"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/search-field/"
+    },
+    {
+      "id": "responsive-interaction-search-field-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "search-field"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/search-field/"
+    },
+    {
+      "id": "responsive-visual-spinner-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "spinner"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/spinner/"
+    },
+    {
+      "id": "responsive-accessibility-spinner-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "spinner"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/spinner/"
+    },
+    {
+      "id": "responsive-interaction-spinner-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "spinner"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/spinner/"
+    },
+    {
+      "id": "responsive-visual-skeleton-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "skeleton"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/skeleton/"
+    },
+    {
+      "id": "responsive-accessibility-skeleton-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "skeleton"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/skeleton/"
+    },
+    {
+      "id": "responsive-interaction-skeleton-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "skeleton"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/skeleton/"
+    },
+    {
+      "id": "responsive-visual-toggle-button-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "toggle-button"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/toggle-button/"
+    },
+    {
+      "id": "responsive-accessibility-toggle-button-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "toggle-button"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/toggle-button/"
+    },
+    {
+      "id": "responsive-interaction-toggle-button-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "toggle-button"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/toggle-button/"
+    },
+    {
+      "id": "responsive-visual-tag-group-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "tag-group"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/tag-group/"
+    },
+    {
+      "id": "responsive-accessibility-tag-group-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "tag-group"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/tag-group/"
+    },
+    {
+      "id": "responsive-interaction-tag-group-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "tag-group"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/tag-group/"
+    },
+    {
+      "id": "responsive-visual-counter-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "counter"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/counter/"
+    },
+    {
+      "id": "responsive-accessibility-counter-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "counter"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/counter/"
+    },
+    {
+      "id": "responsive-interaction-counter-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "counter"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/counter/"
+    },
+    {
+      "id": "responsive-visual-toast-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "toast"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/toast/"
+    },
+    {
+      "id": "responsive-accessibility-toast-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "toast"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/toast/"
+    },
+    {
+      "id": "responsive-interaction-toast-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "toast"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/toast/"
+    },
+    {
+      "id": "responsive-visual-combobox-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "combobox"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/combobox/"
+    },
+    {
+      "id": "responsive-accessibility-combobox-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "combobox"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/combobox/"
+    },
+    {
+      "id": "responsive-interaction-combobox-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "combobox"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/combobox/"
+    },
+    {
+      "id": "responsive-visual-token-input-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "token-input"
+      ],
+      "scope": "本地双主题桌面截图与 320/390/2560px 页面级布局采样；官网可访问条目另有公开对照，非完整视觉验收。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/token-input/"
+    },
+    {
+      "id": "responsive-accessibility-token-input-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "token-input"
+      ],
+      "scope": "本地 Edge 桌面双主题初始状态 axe WCAG 2A/AA 与 2.1AA 检查，无该规则集报告的违规；不等同完整无障碍或人工读屏。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/token-input/"
+    },
+    {
+      "id": "responsive-interaction-token-input-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "token-input"
+      ],
+      "scope": "本地双主题指定操作、状态或加载动效断言；未覆盖所有变体与跨浏览器完整操作。",
+      "source": "reference/evidence/responsive-accessibility-20261124.json",
+      "route": "/zh-hans/components/token-input/"
+    },
+    {
+      "id": "chart-workspace-visual-radar-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "radar-chart-card"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/radar-chart-card/"
+    },
+    {
+      "id": "chart-workspace-interaction-radar-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "radar-chart-card"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/radar-chart-card/"
+    },
+    {
+      "id": "chart-workspace-accessibility-radar-chart-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "radar-chart-card"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/radar-chart-card/"
+    },
+    {
+      "id": "chart-workspace-visual-radial-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "radial-chart-card"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/radial-chart-card/"
+    },
+    {
+      "id": "chart-workspace-interaction-radial-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "radial-chart-card"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/radial-chart-card/"
+    },
+    {
+      "id": "chart-workspace-accessibility-radial-chart-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "radial-chart-card"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/radial-chart-card/"
+    },
+    {
+      "id": "chart-workspace-visual-heatmap-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "heatmap-chart-card"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/heatmap-chart-card/"
+    },
+    {
+      "id": "chart-workspace-interaction-heatmap-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "heatmap-chart-card"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/heatmap-chart-card/"
+    },
+    {
+      "id": "chart-workspace-accessibility-heatmap-chart-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "heatmap-chart-card"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/heatmap-chart-card/"
+    },
+    {
+      "id": "chart-workspace-visual-scatter-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "scatter-chart-card"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/scatter-chart-card/"
+    },
+    {
+      "id": "chart-workspace-interaction-scatter-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "scatter-chart-card"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/scatter-chart-card/"
+    },
+    {
+      "id": "chart-workspace-accessibility-scatter-chart-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "scatter-chart-card"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/scatter-chart-card/"
+    },
+    {
+      "id": "chart-workspace-visual-combo-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "combo-chart-card"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/combo-chart-card/"
+    },
+    {
+      "id": "chart-workspace-interaction-combo-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "combo-chart-card"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/combo-chart-card/"
+    },
+    {
+      "id": "chart-workspace-accessibility-combo-chart-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "combo-chart-card"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/combo-chart-card/"
+    },
+    {
+      "id": "chart-workspace-visual-orders-chart-card-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "orders-chart-card"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/orders-chart-card/"
+    },
+    {
+      "id": "chart-workspace-interaction-orders-chart-card-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "orders-chart-card"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/orders-chart-card/"
+    },
+    {
+      "id": "chart-workspace-accessibility-orders-chart-card-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "orders-chart-card"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/components/orders-chart-card/"
+    },
+    {
+      "id": "chart-workspace-visual-home-dashboard-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "home-dashboard"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/dashboard/"
+    },
+    {
+      "id": "chart-workspace-visual-finance-dashboard-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "finance-dashboard"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/finance/"
+    },
+    {
+      "id": "chart-workspace-visual-ai-chat-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "ai-chat"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/ai-chat/"
+    },
+    {
+      "id": "chart-workspace-interaction-ai-chat-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "ai-chat"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/ai-chat/"
+    },
+    {
+      "id": "chart-workspace-accessibility-ai-chat-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "ai-chat"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/ai-chat/"
+    },
+    {
+      "id": "chart-workspace-visual-project-board-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "project-board"
+      ],
+      "scope": "本地 Edge 双主题及 320/390/2560px 页面级截图/布局采样；独立工作区或组件预览真实截图，非像素验收。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/project-board/"
+    },
+    {
+      "id": "chart-workspace-interaction-project-board-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "project-board"
+      ],
+      "scope": "本地 Edge 指定数据点、筛选/更新/空状态或工作区真实操作与触摸检查；正式三浏览器未通过。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/project-board/"
+    },
+    {
+      "id": "chart-workspace-accessibility-project-board-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "project-board"
+      ],
+      "scope": "本地 Edge 初始状态 axe、指定图表触摸或看板打开态 axe/无障碍树抽样；非人工读屏及所有状态。",
+      "source": "reference/evidence/chart-workspace-20261124.json",
+      "route": "/zh-hans/templates/project-board/"
+    },
+    {
+      "id": "formal-candidate-visual-20261124",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "button",
+        "input",
+        "select",
+        "modal",
+        "area-chart-card",
+        "home-dashboard",
+        "finance-dashboard",
+        "project-board",
+        "ai-chat"
+      ],
+      "scope": "固定 main acec795 的 Edge 初始态 11 路由×双主题×双视口候选截图，44 PNG 哈希与尺寸通过；尚未人工批准或对照原版像素验收。",
+      "source": "reference/evidence/screenshots/20261124-formal-candidate/manifest.json"
+    },
+    {
+      "id": "formal-recent-accessibility-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "project-board",
+        "ai-chat",
+        "area-chart-card",
+        "modal"
+      ],
+      "scope": "最新 main 的 33 组页面布局与初始态 axe 检查无问题；含独立工作区及 RTL 页面，非逐状态或人工读屏验收。",
+      "source": "reference/evidence/formal-preparation-20261124.json"
+    },
+    {
+      "id": "formal-production-interaction-20261124",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "project-board",
+        "ai-chat"
+      ],
+      "scope": "最新生产 Pages 45426148628 通过，实际 Edge 检查跨列拖放和会话草稿隔离恢复；不代表完整交互或真机验收。",
+      "source": "reference/evidence/formal-preparation-20261124.json"
+    },
+    {
+      "id": "formal-full-edge-accessibility-20261124",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "color",
+        "typography",
+        "announcement",
+        "avatar",
+        "breadcrumb",
+        "button",
+        "button-group",
+        "carousel",
+        "checkbox",
+        "chip",
+        "close-button",
+        "date-picker",
+        "divider",
+        "dropdown",
+        "file-upload",
+        "icon-button",
+        "input",
+        "input-otp",
+        "link-button",
+        "notification",
+        "pagination",
+        "radio",
+        "segmented-control",
+        "select",
+        "slider",
+        "social-button",
+        "switch",
+        "table",
+        "tabs",
+        "textarea",
+        "tree-view",
+        "tooltip",
+        "agent-thinking",
+        "composer-loader",
+        "composer-panel",
+        "composer-attachments",
+        "auth-card",
+        "web-search",
+        "task-list",
+        "agent-limits-card",
+        "questionnaire",
+        "agent-creator",
+        "agent-progress",
+        "calendar",
+        "data-grid",
+        "data-table",
+        "notification-center",
+        "settings-modal",
+        "sidebar",
+        "stat-cards",
+        "revenue-chart-card",
+        "activity-rings-card",
+        "area-chart-card",
+        "bar-list-card",
+        "combo-chart-card",
+        "contributions-card",
+        "earnings-chart-card",
+        "funnel-chart-card",
+        "heatmap-chart-card",
+        "most-active-days-card",
+        "radar-chart-card",
+        "radial-chart-card",
+        "line-chart-card",
+        "sankey-chart-card",
+        "scatter-chart-card",
+        "sleep-score-card",
+        "stage-bars-card",
+        "steps-card",
+        "chat-starter",
+        "multi-agent-chat",
+        "ai-chat",
+        "ai-image-generation",
+        "ai-profile",
+        "finance-dashboard",
+        "home-dashboard",
+        "marketing-dashboard",
+        "medical-profile",
+        "project-board",
+        "search-field",
+        "badge",
+        "progress",
+        "spinner",
+        "skeleton",
+        "accordion",
+        "toggle-button",
+        "tag-group",
+        "modal",
+        "popover",
+        "counter",
+        "toast",
+        "drawer",
+        "number-field",
+        "combobox",
+        "meter",
+        "time-field",
+        "context-menu",
+        "date-calendar",
+        "color-picker",
+        "token-input",
+        "command-palette",
+        "composer",
+        "orders-chart-card",
+        "template:calendar",
+        "template:hr"
+      ],
+      "scope": "最新 main acec795 全站 1440 双主题初始态 axe，455 组扩展布局/页面检查均无问题；仅实际映射路由，非逐状态、三浏览器或人工读屏完整证据。",
+      "source": "reference/evidence/formal-responsive-20261124.json"
+    },
+    {
+      "id": "formal-three-browser-accessibility-45426162052",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "color",
+        "typography",
+        "announcement",
+        "avatar",
+        "breadcrumb",
+        "button",
+        "button-group",
+        "carousel",
+        "checkbox",
+        "chip",
+        "close-button",
+        "date-picker",
+        "divider",
+        "dropdown",
+        "file-upload",
+        "icon-button",
+        "input",
+        "input-otp",
+        "link-button",
+        "notification",
+        "pagination",
+        "radio",
+        "segmented-control",
+        "select",
+        "slider",
+        "social-button",
+        "switch",
+        "table",
+        "tabs",
+        "textarea",
+        "tree-view",
+        "tooltip",
+        "agent-thinking",
+        "composer-loader",
+        "composer-panel",
+        "composer-attachments",
+        "auth-card",
+        "web-search",
+        "task-list",
+        "agent-limits-card",
+        "questionnaire",
+        "agent-creator",
+        "agent-progress",
+        "calendar",
+        "data-grid",
+        "data-table",
+        "notification-center",
+        "settings-modal",
+        "sidebar",
+        "stat-cards",
+        "revenue-chart-card",
+        "activity-rings-card",
+        "area-chart-card",
+        "bar-list-card",
+        "combo-chart-card",
+        "contributions-card",
+        "earnings-chart-card",
+        "funnel-chart-card",
+        "heatmap-chart-card",
+        "most-active-days-card",
+        "radar-chart-card",
+        "radial-chart-card",
+        "line-chart-card",
+        "sankey-chart-card",
+        "scatter-chart-card",
+        "sleep-score-card",
+        "stage-bars-card",
+        "steps-card",
+        "chat-starter",
+        "multi-agent-chat",
+        "ai-chat",
+        "ai-image-generation",
+        "ai-profile",
+        "finance-dashboard",
+        "home-dashboard",
+        "marketing-dashboard",
+        "medical-profile",
+        "project-board",
+        "search-field",
+        "badge",
+        "progress",
+        "spinner",
+        "skeleton",
+        "accordion",
+        "toggle-button",
+        "tag-group",
+        "modal",
+        "popover",
+        "counter",
+        "toast",
+        "drawer",
+        "number-field",
+        "combobox",
+        "meter",
+        "time-field",
+        "context-menu",
+        "date-calendar",
+        "color-picker",
+        "token-input",
+        "command-palette",
+        "composer",
+        "orders-chart-card",
+        "template:calendar",
+        "template:hr"
+      ],
+      "scope": "固定 acec795 的正式三浏览器双主题 714 个页面组合通过，含初始或测试结束态 axe；不替代所有交互变体和人工读屏。",
+      "source": "reference/evidence/formal-45426162052/acceptance-summary/summary.json"
+    },
+    {
+      "id": "close-button-visual-20261125",
+      "dimension": "visual",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "固定公开 MIT 上游四档 SVG 容器、路径宽度和线宽经 Edge 实测，8 张双主题双视口 LTR/RTL 交互状态截图；未完成原版全部状态人工审查。",
+      "source": "reference/evidence/close-button-20261125.json",
+      "route": "/zh-hans/components/close-button/"
+    },
+    {
+      "id": "close-button-interaction-20261125",
+      "dimension": "interaction",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "真实鼠标、Enter、Space、Tab 跳过禁用、提交与 focus ref 回归通过；保留全局减少动效约束，待远程跨浏览器复验。",
+      "source": "reference/evidence/close-button-20261125.json",
+      "route": "/zh-hans/components/close-button/"
+    },
+    {
+      "id": "close-button-api-20261125",
+      "dimension": "api",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "原生按钮默认 type、显式 submit、ref、onClick 与旧适配 onPress/禁用行为实际验证；尚未覆盖独立包全部 API 合约。",
+      "source": "reference/evidence/close-button-20261125.json",
+      "route": "/zh-hans/components/close-button/"
+    },
+    {
+      "id": "close-button-accessibility-20261125",
+      "dimension": "accessibility",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "8 组聚焦、禁用、方向与尺寸组合的局部 axe 通过；可访问名称、键盘焦点及禁用不触发经过验证；未进行人工读屏。",
+      "source": "reference/evidence/close-button-20261125.json",
+      "route": "/zh-hans/components/close-button/"
+    },
+    {
+      "id": "close-button-rtl-20261125",
+      "dimension": "rtl",
+      "result": "partial",
+      "components": [
+        "close-button"
+      ],
+      "scope": "真实 DirectionProvider Arabic 切换，SVG 路径保持不镜像，键盘触发及焦点顺序经检查；未完成全部尺寸变体跨浏览器。",
+      "source": "reference/evidence/close-button-20261125.json",
+      "route": "/zh-hans/components/close-button/"
+    }
+  ]
+}

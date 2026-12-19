@@ -1,0 +1,327 @@
+{
+ "date": "2026-11-28",
+ "generated": "2026-11-28T15:30",
+ "data_to": "2026-11-28",
+ "lead": {
+  "id": "043",
+  "title": "给无脸 YouTube 频道做 AI 纪录片管线,$27–107/月,按半年生意做",
+  "headline": "一个题目,一条 15 分钟纪录片:卖给无脸频道的 AI 管线,三个月做到月入 8.8 万美元",
+  "grade": "S",
+  "grade_note": "正在爆发",
+  "grade_why": "正在爆发:这一代 7 月才起,GoMotion 三个月 $8.8 万实收;按 6–9 个月做,盯 YouTube 规则",
+  "verdict": "可以做,但别做第二个 GoMotion:从你自己在跑的题材或语言切进去,当一门 6–9 个月的生意;KDP 那一半别做",
+  "sub": "钱是真的,但集中在两家,管线本身不值钱;买家的频道一被 YouTube 取消变现,订阅就退,寿命按季度算",
+  "money": {
+   "total": "$19.6 万/月",
+   "kind": "实收",
+   "n": 3,
+   "note": "GoMotion 10 月 $87,619 + White Glove Content 10 月 $68,479 + Vid.ai(上一代)10 月 $39,577,均 TrustMRR;StoryShort 10 月 $22,246、TubeTube $9,632;截至 11-01"
+  },
+  "who": [
+   {
+    "name": "GoMotion",
+    "url": "https://gomotionai.com/"
+   },
+   {
+    "name": "White Glove Content",
+    "url": "https://www.whiteglovecontent.com/"
+   },
+   {
+    "name": "TubeTube",
+    "url": "https://www.tubetube.io/"
+   },
+   {
+    "name": "Viducer.ai",
+    "url": "https://viducer.ai/"
+   },
+   {
+    "name": "SubScene",
+    "url": "https://subscene.io/"
+   },
+   {
+    "name": "StoryShort(上一代)",
+    "url": "https://storyshort.ai/"
+   },
+   {
+    "name": "Vid.ai(上一代)",
+    "url": "https://vid.ai/"
+   }
+  ],
+  "tags": [
+   "可追",
+   "YouTube / KDP 内容管线",
+   "月订阅 + 额度"
+  ],
+  "wrong": [
+   "GoMotion 11、12 月连续两个月低于 10 月的 $87,619:这一代见顶比想的早,别再进场",
+   "YouTube 再做一轮成批终止并点名 AI 历史 / 纪录片类频道:窗口关上",
+   "White Glove MRR 掉到 $50,000 以下:买家开始成批退场",
+   "反过来,TubeTube、Viducer、SubScene 里有一家 12 月过 $20,000,或出现只做一门非英语的长视频管线到 $10,000:细分比想的宽"
+  ],
+  "recheck": "12-01",
+  "updated": "2026-11-02",
+  "retired": null,
+  "notes": [
+   {
+    "date": "2026-11-11",
+    "note": "Viducer.ai 的 30 天收入到 $8,214、近 7 天 $3,267,比 10 月的 $6,828 明显加速;但它的 MRR 只有 $1,416、20 个订阅,收入八成来自一次性额度包,别把它读成订阅规模在涨。"
+   },
+   {
+    "date": "2026-11-10",
+    "note": "Viducer.ai 近 7 天收入从 $1,353 涨到 $3,267,30 天 $8,214;但它的 MRR 只有 $1,416、20 个订阅,收入主要来自一次性额度包,别把它当成订阅规模在涨。"
+   },
+   {
+    "date": "2026-11-09",
+    "note": "Viducer.ai 30 天收入从 $6,828 升到 $8,214(+94%),近 7 天 $1,353→$3,267;但它的 MRR 只有 $1,416、20 个订阅,增长基本来自一次性额度包,不能当成订阅规模看"
+   },
+   {
+    "date": "2026-11-05",
+    "note": "Viducer.ai 30 天收入 $8,214(+94%),近 7 天从 $1,353 涨到 $3,267;但它的 MRR 只有 $1,416、20 个订阅,涨的基本是一次性额度包,不是订阅规模——离「一家过 $20,000」那条线还差一半以上。"
+   },
+   {
+    "date": "2026-11-04",
+    "note": "Viducer.ai 近 7 天收入从 $1,353 涨到 $3,267,30 天 $8,214,但 MRR 只有 $1,416、20 个订阅,涨的几乎都是一次性额度包而不是订阅——离 $20,000 那条线还差得远,别把它当成细分变宽的信号。"
+   }
+  ],
+  "rows": {
+   "背景": "给批量开无脸 YouTube 频道的人卖「稿子 → 15 分钟纪录片」管线;领头的 GoMotion 2026-07 上线",
+   "机会": "上一代 Shorts 工具 1 月见顶后腰斩,买家往长视频走;长视频每千次播放的收入高一个数量级",
+   "需求": "一道好算的算术:$59 出 30 条,一条 500 播放回本;卖点是 YouTube 后台收入截图",
+   "竞争": "10 月七家长视频工具 $18.9 万,GoMotion 占 46%、加 White Glove 占 83%;开源 MoneyPrinterTurbo 13.7 万星",
+   "收入": "GoMotion 10 月 $87,619;White Glove $68,479 走平;其余五家 $1.9k–11.7k;KDP 工具见顶后掉 23–80%",
+   "增长": "联盟分成 + YouTube 教程(GoMotion);Meta 买量配「这个频道赚了 $148,000」素材(White Glove、FacelessReels)",
+   "窗口期": "上一代从上线到见顶 16–17 个月;这一代起得快、YouTube 2026-07 又写细了不真实内容规则,估计更短",
+   "适合谁": "自己在跑无脸频道、懂一个题材或一门非英语、会编排视频 / TTS / 素材 API 的 1–2 人"
+  },
+  "url": "https://stringers.io/m/043.html",
+  "article": "https://stringers.io/demo/article/043.html",
+  "json": "https://stringers.io/demo/article/043.json"
+ },
+ "seconds": [
+  {
+   "id": "013",
+   "title": "给日韩捷等空位语种做 AI 定制歌曲礼物,$20 一次,靠 Meta 买量",
+   "headline": "一首让人哭出来的 $21 歌:AI 定制歌曲礼物,钱在会投广告的人手里",
+   "grade": "S",
+   "grade_note": "正在爆发",
+   "grade_why": "正在爆发:钱是同类里最硬的——GOTOIT 8 个月 Stripe 校验 $266 万,德国单人站也有实收;日韩捷语种几乎没人投,赶 2-14 情人节",
+   "verdict": "能做,但这是一门广告生意,不是 AI 生意:会投 Meta / TikTok 短视频的人,挑一个还没人认真投的语种,赶 2027 年情人节。",
+   "sub": "适合有投放经验、母语是空位语种(日语、韩语、捷克语)的 1–2 人;不会投广告、指望 SEO 或应用商店自然量的,按样本收入大概率是每月两位数。",
+   "money": {
+    "total": "$34.1 万/月",
+    "kind": "实收",
+    "n": 3,
+    "note": "GOTOIT(Ukochana Piosenka / TaleTune / Tunezy)约 $33.25 万(Flippa 挂牌 Stripe 校验 8 个月 $266 万 ÷ 8 折月均);personalisierter-song.de $5,504(TrustMRR,Shopify 校验,近 30 天);Lyro $2,841(TrustMRR 近 30 天,含非礼物收入);Songfinch 是真人写歌、数是 2023 年公司自述预计,不计;截至 11-02"
+   },
+   "who": [
+    {
+     "name": "Ukochana Piosenka / TaleTune / Tunezy",
+     "url": "https://ukochanapiosenka.pl/"
+    },
+    {
+     "name": "personalisierter-song.de",
+     "url": "https://personalisierter-song.de/"
+    },
+    {
+     "name": "Songfinch",
+     "url": "https://www.songfinch.com/"
+    },
+    {
+     "name": "OurSongs: Custom Song Maker",
+     "url": "https://apps.apple.com/us/app/id6767680175"
+    },
+    {
+     "name": "Lyro",
+     "url": "https://lyromusic.com/"
+    },
+    {
+     "name": "SonglyGift",
+     "url": "https://app.songlygift.com/"
+    }
+   ],
+   "tags": [
+    "可启发",
+    "欧洲多语种 · 网页 + Meta / TikTok 买量",
+    "一次性付费 €10–40"
+   ],
+   "wrong": [
+    "Flippa 14576059 在 30 天内大幅降价,或以远低于 $95 万成交 / 撤下——做成的人自己在下坡",
+    "TaleTune + Ukochana Piosenka 的 Meta 在投广告(11-02 约 760 条)在 2027 年 1 月后腰斩以上——圣诞后不续投,单位经济算不过来",
+    "Google Gemini 或 Suno 推出带付款、礼物页、多语种的「送一首歌」",
+    "反过来:日语或韩语的同类在 Meta 上连续投满 30 天且在投条数在涨——空位是真的,要抓紧"
+   ],
+   "recheck": "12-01",
+   "updated": "2026-11-08",
+   "retired": null,
+   "notes": [],
+   "rows": {
+    "背景": "Songfinch 用真人写歌 $200 一首做到 2023 年预计 $7,500 万;AI 把成本压到一首几毛钱",
+    "机会": "波兰 GOTOIT 8 个月 12.6 万单、$266 万、利润 25%(Flippa,Stripe 校验),11-01 挂牌 $95 万",
+    "需求": "买家多是父母辈,买的是「对方听哭了」那一刻;差评集中在名字写错、不能改、退款没人回、被偷偷订阅",
+    "竞争": "Meta 在投:西语约 5,900 条、英语约 4,900、葡语约 2,400;日语约 40、韩语约 13、捷克语约 10(11-02,按各语种最常见的一种说法搜)",
+    "收入": "GOTOIT 月均 $33.3 万;德国单人站 $5.5k/30 天;SEO / Reddit 获客的 4 家在 $0–96",
+    "增长": "靠退款换来的买家反应视频做广告素材,一套模板换字幕铺 16 个语种站;英语站已建好但 0 条广告",
+    "窗口期": "跟节日走:圣诞对新人来不及,2027-02-14 情人节是现实目标;Gemini 一旦做成礼物流程,低价档先没",
+    "适合谁": "一人懂投放、一人母语是空位语种;只会写代码、想做英 / 西 / 葡主战场或做 App 订阅的别来"
+   },
+   "url": "https://stringers.io/m/013.html",
+   "article": "https://stringers.io/demo/article/013.html",
+   "json": "https://stringers.io/demo/article/013.json"
+  },
+  {
+   "id": "040",
+   "title": "给 Claude / ChatGPT 做垂直媒体生成连接器,卖充值额度,要进目录",
+   "headline": "Claude 不会画画,有人替它收钱:往聊天框里卖出图出视频的额度,还剩多少位置",
+   "grade": "S",
+   "grade_note": "正在爆发",
+   "grade_why": "正在爆发:进 Claude 目录的一人连接器两个月实收 $20 万,垂直品类年底前还空",
+   "verdict": "可以做,但只做一个垂直的、能进 Claude / ChatGPT 目录的媒体连接器;通用的「所有模型一个额度池」已经没有位置",
+   "sub": "值钱的是目录里的位置和「Claude 能不能 X」的搜索流量,不是批发价上的那一倍差价;12 月底前进不了目录就别再投入",
+   "money": {
+    "total": "$15.8 万/月",
+    "kind": "实收",
+    "n": 3,
+    "note": "聊天框 / 编程助手里的连接器:CreativeClaw $107,694 + Hypit $47,729 + Agent Media $2,919(均 TrustMRR 近 30 天);创作者平台 Kolbo.AI $90,001 和批发 API(GPTProto $96,513、APIPod $52,734)是另一门生意,未计;截至 11-01"
+   },
+   "who": [
+    {
+     "name": "CreativeClaw",
+     "url": "https://creativeclaw.co"
+    },
+    {
+     "name": "Hypit",
+     "url": "https://hypit.ai"
+    },
+    {
+     "name": "Kolbo.AI",
+     "url": "https://kolbo.ai"
+    },
+    {
+     "name": "APIPod",
+     "url": "https://apipod.ai"
+    },
+    {
+     "name": "GPTProto",
+     "url": "https://gptproto.com"
+    }
+   ],
+   "tags": [
+    "可追",
+    "Claude / ChatGPT 插件 · AI 媒体生成",
+    "充值额度"
+   ],
+   "wrong": [
+    "CreativeClaw 11 月月收入跌破 $8 万:货架红利比想的短",
+    "Anthropic 自己发图像 / 视频生成,或 Claude 目录视频类前排被 Runway、Higgsfield 挤满",
+    "Hypit 11 月掉到 $3 万以下:开源 + KOL 只是一波,别学这条路",
+    "反过来:11 月出现第二个垂直连接器 30 天过 $1 万——垂直这条路比想的更宽,该加快"
+   ],
+   "recheck": "12-01",
+   "updated": "2026-11-02",
+   "retired": null,
+   "notes": [],
+   "rows": {
+    "背景": "Claude 故意不出图出视频;一个人做的 CreativeClaw 9 月进 Claude 插件目录,当月收入 ×17.7",
+    "机会": "在聊天框里补上出图、视频、配音这只手,按条充值;用户不比价,定价约批发价 2 倍",
+    "需求": "不离开对话、不再订一个月、一句话出几个变体自己挑;要稳定连得上,成品要像样",
+    "竞争": "通用格已被 CreativeClaw、Kolbo 和 Runway / Higgsfield / HeyGen 自家 MCP 占住;Claude 目录里做视频的仅 3 家",
+    "收入": "CreativeClaw 30 天 $107,694(九成是充值);Hypit $47,729 在滑;批发 API 三家合计约 $19 万但在打价格战",
+    "增长": "没人买量(Meta 广告库上一家都没在投);靠进目录 + 512 页「Claude 能不能 X」SEO,或开源 + KOL 冲星",
+    "窗口期": "按月算:目录位置先到先得(推断);Anthropic 自己做媒体生成或大厂挤满目录就关",
+    "适合谁": "做过 MCP / OAuth、会接 fal 这类批发 API、懂某一类素材买家的个人或两人"
+   },
+   "url": "https://stringers.io/m/040.html",
+   "article": "https://stringers.io/demo/article/040.html",
+   "json": "https://stringers.io/demo/article/040.json"
+  },
+  {
+   "id": "039",
+   "title": "给 AI agent 卖单一垂直平台的数据 API,按量收费,先给聚合商供货",
+   "headline": "给 AI agent 卖数据:按次收钱是真生意,通用那一层已经在比价",
+   "grade": "S",
+   "grade_note": "正在爆发",
+   "grade_why": "正在爆发:agent 要数据,9 家实收 $12 万/月,AnyAPI 一人 4 个月到 $1.7 万",
+   "verdict": "可以做,但别做第 N 个「一把 key 抓所有社交平台」:去找一扇关着、门后数据直接换钱的门,起步先给 AnyAPI、Apify 当供货商",
+   "sub": "前提是能长期养爬虫和代理、肯写几十篇比较文、接受半年才起量;通用社媒 API 已有路由商替买家比价,单价半年多降了 9 倍",
+   "money": {
+    "total": "$8.5 万/月",
+    "kind": "实收",
+    "n": 3,
+    "note": "SocialCrawl $42,896(97% 是充值)+ SoldComps $24,532(只卖 eBay 成交价)+ AnyAPI $17,510(含付给上游的流水),均为 TrustMRR 近 30 天;ScrapeCreators 自报 $2 万/月,未经支付平台校验,未计入;TrustMRR 上同类 9 家 30 天合计约 $12.1 万;截至 11-01"
+   },
+   "who": [
+    {
+     "name": "SocialCrawl",
+     "url": "https://www.socialcrawl.dev/"
+    },
+    {
+     "name": "SoldComps",
+     "url": "https://sold-comps.com/"
+    },
+    {
+     "name": "AnyAPI",
+     "url": "https://getanyapi.com/"
+    },
+    {
+     "name": "Social Fetch",
+     "url": "https://www.socialfetch.dev/"
+    },
+    {
+     "name": "ScrapeCreators",
+     "url": "https://scrapecreators.com/"
+    },
+    {
+     "name": "Xquik",
+     "url": "https://xquik.com/"
+    }
+   ],
+   "tags": [
+    "可追",
+    "开发者 / AI agent 数据 API",
+    "按量收费"
+   ],
+   "wrong": [
+    "12 月初看 11 月:SocialCrawl、AnyAPI、Social Fetch 里两家月收入低于 10 月——需求没想的大",
+    "2027-01 前 TrustMRR 上再冒出两家下半年上线、30 天过 $1 万的通用社媒 API——通用层没挤满,判断偏保守",
+    "SoldComps 11 月掉头——「关着的门」这条路也不稳",
+    "Google 或 Reddit 对 SerpApi 的案子出现不利于抓取方的实体判决——整个方向风险重估"
+   ],
+   "recheck": "12-01",
+   "updated": "2026-11-08",
+   "retired": null,
+   "notes": [
+    {
+     "date": "2026-11-09",
+     "note": "1Lookup(电话/邮箱/IP 实时校验 API)30 天收入 $499,880、MRR $274,934、758 个订阅,Meta 在投广告从 15 条加到 42 条。数据 API 头部还在加码买量,但它是 2022 年就上线的校验类产品,不是社媒抓取留下的空位——当参照,别当机会。"
+    },
+    {
+     "date": "2026-11-08",
+     "note": "1Lookup(电话 / 邮箱 / IP 实时校验 API)30 天收入 $499,880(+30%),MRR $274,934、758 个订阅,Meta 在投广告从 15 条加到 42 条。数据 API 这层确实能赚钱,但它是 2022 年就成立的老产品——是给新进入者的参照,不是空位。"
+    },
+    {
+     "date": "2026-11-07",
+     "note": "电话 / 邮箱 / IP 校验 API 1Lookup 30 天收入 $499,880(+30%,MRR $274,934、758 个订阅),在投 Meta 广告从 15 条加到 42 条——垂直数据 API 靠买量能做到月流水 50 万美元级;但它是 2022 年就上线的老产品,说明挑品类时要避开这种已有规模玩家占住的垂直门。"
+    },
+    {
+     "date": "2026-11-06",
+     "note": "1Lookup(电话/邮箱/IP 实时校验 API)30 天收入 $499,880、环比 +30%,MRR $274,934、758 个订阅,Meta 在投广告从 15 条加到 42 条。数据 API 的头部还在加码获客,但它是 2022 年就成立的校验类产品,不是社媒抓取留下的空位。"
+    }
+   ],
+   "rows": {
+    "背景": "牛津博士的第五个产品 SocialCrawl,改卖给 AI agent 后 10 月收 $47,045,97% 是充值",
+    "机会": "agent 要调外部数据,平台不给或很贵;把抓取、反爬、统一格式包成一把 key 按次卖",
+    "需求": "别让我养爬虫、所有平台一个格式(省 token)、不用不花钱、比官方便宜(X 官方抓 3.1 万粉丝 $300)",
+    "竞争": "通用社媒 API 十几家,AnyAPI 已在 470 个上游间路由比价;只做 X / Reddit 的走平或卖不掉",
+    "收入": "TrustMRR 上 9 家 30 天约 $12.1 万;SocialCrawl $42,896、SoldComps $24,532、AnyAPI $17,510",
+    "增长": "Meta / TikTok 一家都没投;靠比较文 + Google 搜索广告(Social Fetch)、Show HN、MCP 和 agent skills",
+    "窗口期": "不是窗口,是正在商品化的一层;关着的门(如 eBay 成交价)还有位置;SEO 要半年起效",
+    "适合谁": "会后端、能 7×24 养爬虫、懂某个行业数据的 1–3 人;不适合指望一次发布起量或怕法律灰区的"
+   },
+   "url": "https://stringers.io/m/039.html",
+   "article": "https://stringers.io/demo/article/039.html",
+   "json": "https://stringers.io/demo/article/039.json"
+  }
+ ],
+ "all": "https://stringers.io/api/all.json",
+ "status": "https://stringers.io/status.json"
+}

@@ -1,0 +1,10 @@
+# Magenta Pencil — "a white page, a pencil drawing, one loud dot"
+**Pick it when** the subject is dry or intimidating and the product must feel light and honest: quotes and estimates, onboarding questionnaires, service summaries, forms, account overviews, explainers with a single answer.
+
+- **Ground.** Light-led: white `#FFFFFF` with page bands `#FAFAFA`; cards are white with a 1 pt hairline `#EDE9ED` and the faintest shadow (y 1, blur 4, 6 %). Drawing wells `#F4F3F4`. Dark: graphite `#1B1A1C`, cards `#252326`, wells `#2F2C30`, hairline `#3A363B`.
+- **Text.** Light: charcoal `#4A4A4A` / `#878385` / `#B0ADAF`. Dark: `#EDEAED` / `#A8A3A7` / `#756F74`.
+- **Colour.** One hot magenta `#FF0083` (dark `#FF3D9E`), used four ways only: the primary button, the selected tab underline, one hero disc, a tiny marker glyph. A small teal dot `#2EC4B6` marks an active status.
+- **Type.** A light text serif for screen titles and card headings, centred, 22–26 pt (New York Regular stands in). A humanist sans for everything else: labels Regular 15, section captions uppercase 12 tracked +6 %, button labels uppercase 13 tracked +8 %. The figure inside the hero disc is sans Light 56. Chinese: PingFang SC Light titles, Regular labels; captions keep the tracking in place of case.
+- **Shape & depth.** Small radius 4–6 on cards and buttons; buttons are compact rectangles, not capsules. Tabs are text-only with a 2 pt underline. Item glyphs are pencil drawings: 1.5 pt grey `#5A5357` strokes with pale grey shading, no fills, each sitting in a 64 pt round well. A larger drawing may stand on a ground line across the top of a screen.
+- **Emphasis device.** (1) The magenta disc: one solid circle, about 120 pt, holding in white the single figure the screen exists for. (2) Pencil drawings in place of icons: objects drawn, not symbolised.
+- **Never.** Black text; coloured drawings; a second accent; magenta on cards, wells or large surfaces; capsule buttons; heavy weights; filled icon sets; more than one disc per screen.

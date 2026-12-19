@@ -1,0 +1,10 @@
+# Cobalt Slab — "a bone-sheet bulletin with one electric-blue bar"
+**Pick it when** the app announces a few items that count and wants each to land as a printed notice: member updates, programmes, guest lists, timetables, profiles, any screen with one next step.
+
+- **Ground.** Light-led: warm bone `#ECE9E4` edge to edge, never pure white; a lighter sheet `#F4F2EE` only behind long reading. Pictures sit flush and square, often black-and-white, sometimes full width. Hero objects stand on a grey fade `#E2E2E4`. Hairlines `#C9C5BE`. Dark appearance: soot `#141414` ground, sheet `#1E1E1E`, hairlines `#3A3A3A`.
+- **Text.** Ink `#111111` titles and labels, graphite `#3E3E3E` reading text, stone `#8A8782` small print and idle section labels. Dark: `#F2EFEA` / `#BDB9B2` / `#7A7771`.
+- **Colour.** One electric cobalt `#0A3CFF`, pressed `#0029C7`, only as a fill under white capitals. A deeper ultramarine `#0010F0` may appear once as a loose hand-drawn swirl behind a headline poster. Nothing else is coloured.
+- **Type.** Two faces. Headlines and labels: a condensed bold grotesk in capitals, 24–30 pt titles stacked two rows deep and centred, 11 pt kickers and section labels with +6 % tracking. Reading text: a transitional serif Regular 15/24, centred under the headline in short paragraphs. Times and addresses: 11 pt tracked caps beside thin outline icons. Chinese: PingFang SC Semibold for headlines and caps labels, PingFang SC Regular at 15/26 for reading text; Latin keeps the two faces.
+- **Shape & depth.** Radius 0 everywhere. The bar is a full-width 48 pt cobalt rectangle inset 16 pt, label left, a short value or arrow right. Section switches are plain caps labels; the chosen one gets a 1 pt underline. No cards, shadows, capsules or filled icons.
+- **Emphasis device.** (1) The cobalt slab: exactly one per screen, pinned near the bottom. (2) A centred condensed caps headline above a centred serif paragraph, set as a printed notice.
+- **Never.** Rounded corners; white pages; a second accent; outlined buttons; gradient bars; more than one slab.

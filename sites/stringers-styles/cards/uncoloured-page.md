@@ -1,0 +1,10 @@
+# Uncoloured Page — "a colouring page nobody has filled in yet"
+**Pick it when** the product asks for calm, single-purpose sessions and rewards them with small collectibles: countdown and concentration tools, gentle routines, screen-time helpers, tiny collecting games, quiet checklists.
+
+- **Ground.** Light only, and without hue. White `#FFFFFF` page; a soft gingham of `#F1F1F1` squares, 48 pt, rotated a few degrees, covers the lead screen; inset panels `#F5F5F5`, radius 8. Dark, if required, inverts: `#111111` page, `#1C1C1C` gingham, `#F2F2F2` lines, `#A0A0A0` secondary.
+- **Text.** Ink `#111111`, secondary `#555555`, tertiary `#8A8A8A`, disabled `#B8B8B8`. Nothing else.
+- **Colour.** None. No accent, no status colours, no tinted fills. State is shown by line weight and by grey: done items get a `#E9E9E9` fill inside their outline, pending ones stay white, unavailable ones drop to a `#B8B8B8` line.
+- **Type.** A neat single-stroke handwriting face with round terminals and wide letter-spacing, one weight only: prompts 26, labels 17, small print 14. Large figures use the same stroke at 44 with tabular spacing. Chinese: PingFang SC Light with 4% letter-spacing.
+- **Shape & depth.** Everything is a black outline, 2.5 pt, with round joins: screens are r28 outlined frames, the main object is an outline picture seen from above, controls are bare glyphs in ink. The one raised element is the counter: a white r20 slab with a double outline and a soft grey drop shadow `#D9D9D9`, like a small appliance resting on the cloth. Collectible items are outline pictures about 56 pt in a three-column grid on a grey panel; a picked item lifts with the same shadow.
+- **Emphasis device.** (1) The central outline picture, 320 pt wide, filling the lead screen on the gingham. (2) The raised counter slab with its 44 pt figures, the only shadowed element.
+- **Never.** Any hue, even for errors; filled black shapes; geometric sans type; hairline 1 pt outlines; gradients; real-world imagery; more than one shadowed element.

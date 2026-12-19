@@ -8,12 +8,12 @@
 
 | 指标 | 数值 |
 | --- | ---: |
-| 扫描 HTML 文件 | 28 |
-| 存在外链的站点 | 10 / 23 |
-| 外部引用（按 URL + 来源去重） | 37 |
+| 扫描 HTML 文件 | 161 |
+| 存在外链的站点 | 11 / 31 |
+| 外部引用（按 URL + 来源去重） | 38 |
 | ├ 追踪 / 分析类 | 4 |
-| └ 运行时 CDN 类 | 33 |
-| 涉及的第三方域名 | 16 |
+| └ 运行时 CDN 类 | 34 |
+| 涉及的第三方域名 | 17 |
 | 快照中残留的原站统计 ID | 2 |
 
 ## 逐站明细
@@ -25,6 +25,7 @@
 | `bencho` | CDN 3 | 3 | — |
 | `firewood` | CDN 3 | 3 | — |
 | `icon-museum` | CDN 1 | 1 | — |
+| `opencode-data-zh` | CDN 1 | 1 | — |
 | `outlier-portfolio` | CDN 5 | 5 | — |
 | `pnpm-io` | 追踪 1 · CDN 4 | 5 | `G-RPD4HWL84Z` |
 | `railcode` | CDN 2 | 2 | — |
@@ -59,6 +60,10 @@
 ### `icon-museum`
 
 - `CDN` · link · `assets.icon.museum` — https://assets.icon.museum
+
+### `opencode-data-zh`
+
+- `CDN` · link · `opencode.ai` — https://opencode.ai
 
 ### `outlier-portfolio`
 

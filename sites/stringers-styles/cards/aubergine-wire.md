@@ -1,0 +1,10 @@
+# Aubergine Wire — "a chartreuse wire drawn round an aubergine dusk"
+**Pick it when** the app is a quiet, late-evening collection of sessions or long-form pieces that people pick by feel, and you want it to look like a dim lounge rather than a dashboard: spoken programmes, classes, rituals, reading lists, slow guided flows.
+
+- **Ground.** Deep aubergine `#362337` on every screen, lifted panels `#402A2D` / `#46353B`; the player and detail screens let a dimmed full-bleed picture sit under a `#36242D` scrim at 55 %. Light: dusty rose sheet `#F3ECEB` with panels `#FFFFFF`, aubergine stays as ink.
+- **Text.** On aubergine: `#F4EEEA` / `#B9AAB0` / `#7D6B73`. Wide-tracked caps labels in `#F4EEEA`, sub-lines in `#B9AAB0`. Light: `#2A1A2B` / `#6E5C66`.
+- **Colour.** One acid chartreuse `#DAF472` and only as a wire: a 1.5 pt inset frame inside the featured cards, the ring round the pause key, the scrubber dot, the active tab glyph. Featured cards carry iridescent smeared-light pictures (`#4A619A`, `#779A9B`, a magenta `#C0407A`) — colour lives in pictures, never in fills. Done steps use a cream disc `#E8E4DC`; the next step a moss disc `#6B7560`.
+- **Type.** A light, slightly condensed display serif for card titles and screen heads (Light 34–40, sentence case); a sturdy grotesk Bold 11 with 8 % tracking in capitals for section labels and durations; body grotesk Regular 14. Chinese: PingFang SC Light for titles, Semibold for the caps labels.
+- **Shape & depth.** Cards r12 with the chartreuse wire inset 6 pt; a lifted card overlaps its neighbour by 12 pt and tilts 3° on browse screens. Round 64 pt keys with hairline rings, no fills. Concentric contour lines in `#F4EEEA` at 30 % may sweep in from one edge.
+- **Emphasis device.** (1) The chartreuse wire: whatever is current is outlined, not filled. (2) A row of numbered discs — cream done, moss next, aubergine locked.
+- **Never.** Filled chartreuse buttons; black or neutral grey grounds; bold serif; more than one wire per card; flat colour tiles.

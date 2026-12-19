@@ -1,0 +1,10 @@
+# Lilac Chain — "pale violet air, with ovals that hold hands"
+**Pick it when** the product is about people and what they have in common: profiles, people discovery, groups and circles, shared interests, preference pickers, community directories.
+
+- **Ground.** Light-led: the whole interface is tinted, never white. Canvas `#F3F6FF`, panels and bars one step deeper `#E9ECF8`, account and settings screens deeper still `#DBE0FE`. Dark ("incognito"): violet black `#090516`, panels `#1B1830`, bars `#262240`.
+- **Text.** Light: ink navy `#1B2231` / `#5D6478` / `#9AA0B4`. On the deep tint, headings turn indigo `#3A4EBC`. Dark: `#F1F0FA` / `#A9A6C4` / `#6E6A8C`.
+- **Colour.** Indigo `#4A55C9` for the count disc, links and the primary capsule. Black `#111111` for the two decisive round keys. Chain outlines are indigo, turning orchid `#C55BD8` where two ovals overlap. A small vermilion `#E0412B` medallion may mark a status. Pictures bring everything else.
+- **Type.** A slightly wide geometric grotesk, Regular and Medium only: names Medium 22, section headings Medium 17, meta Regular 14 separated by centred dots. Micro-labels are monospace capitals, 9 pt, inside a hairline capsule. Chinese: PingFang SC Medium names, Regular meta; micro-labels stay Latin.
+- **Shape & depth.** Ovals and circles on a flat tinted field. Filters are one hairline capsule split into segments by thin rules. Interest chips are borderless tinted capsules `#E6E8F4`, 32 pt. Pictures have radius 12. Action keys are 48 pt discs: black with white glyphs, indigo for the count. The bottom bar is a tinted rounded rectangle, radius 14, with thin line icons. No shadows.
+- **Emphasis device.** (1) The chain: items that two sides share are drawn as outlined ovals that overlap at their ends, joined by a pinched waist, with a two-ring glyph and a count above. (2) The orbit: a thin indigo circle around one large round picture, with smaller round pictures riding on it.
+- **Never.** White cards; grey neutral surfaces; drop shadows; filled colour chips; heavy or bold weights; more than one chain per screen; square avatars.

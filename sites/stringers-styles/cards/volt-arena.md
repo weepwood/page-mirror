@@ -1,0 +1,10 @@
+# Volt Arena — "a scoreboard switched on after dark"
+**Pick it when** the product is about effort and momentum and its content is people or action imagery: programmes, challenges, schedules of sessions, progress logs, competitive leaderboards.
+
+- **Ground.** Dark-led: near-black canvas `#0A0A0A`, panels `#161616`, raised rows `#222222`, hairline `#2E2E2E`. Light: canvas `#FFFFFF`, panels `#F2F2F2`, ink `#0A0A0A`; a pale volt band `#F4FFB0` may back a single hero area.
+- **Text.** Dark: `#FFFFFF` / `#A6A6A6` / `#6B6B6B`. Light: `#0A0A0A` / `#5C5C5C` / `#9E9E9E`, divider `#E4E4E4`.
+- **Colour.** One electric volt `#E5FF1A`, always a **fill with black text or glyphs**: the primary capsule, done discs, an active count badge. On dark it may also colour one short link. On light it never becomes text; links stay ink and underlined. Alert red `#FF453A` for limits only. Imagery supplies every other colour.
+- **Type.** Two voices. Hero titles in an **extended heavy grotesk, all caps**, 28–40 pt, leading 0.95, tracking 0. Everything else SF Pro: greetings Bold 22, rows Semibold 15, meta Regular 13 in secondary. Big timers and counts reuse the extended face. Chinese: PingFang SC Heavy for hero titles at line height 1.1, one step larger to match the wide Latin mass; Semibold rows.
+- **Shape & depth.** Image cards run edge to edge inside a radius 20 frame with a bottom-up black scrim (`#000000` 0 → 80 %). Primary capsule 52 pt, full width. A week row of 28 pt circles: done = volt with black check, today = 1.5 pt white ring, later = bare letter. No shadows, no blur, no borders on panels.
+- **Emphasis device.** (1) The stamped title: an extended caps title set over the lower third of a full-bleed image, one meta line beneath. (2) A single volt capsule pinned at the bottom; nothing else on screen is volt-filled except done discs.
+- **Never.** Volt as body text or on white text; a second accent; rounded or light-weight headlines; glass panels; gradients; small tracked engraved labels as the main voice.

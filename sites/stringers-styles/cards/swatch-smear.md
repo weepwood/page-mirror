@@ -1,0 +1,10 @@
+# Swatch Smear — "every colour arrives as a real smear"
+**Pick it when** choosing among many close variants is the whole job and the variants differ in texture as much as in hue: theme pickers, ink sets, finish selectors, pen sets, look shelves, fill tools.
+
+- **Ground.** Light-led: pure white page `#FFFFFF`, grey trays `#F0F0F0`, segment bar `#E4E4E6`, selected segment `#C9C9CC`, row rule `#ECEAE9`. Dark: graphite `#161515`, trays `#242222`, bar `#2E2C2C`.
+- **Text.** Soft black `#3A3536`, grey `#8E8A89`, faint grey `#B5B0AE` for row heads. Dark: `#F2EFEE` / `#9B9695`.
+- **Colour.** The chrome has no hue at all. Colour appears only inside swatches that look physically made: a dragged smear with ridges and a glossy highlight, a loose heap of grain, a cracked pressed disc, a scatter of glints. A typical set reads clay `#BE8263`, mulberry `#85414E`, smoke `#403A3C`, sand `#D2B195`, apricot `#E0B096`. A set's cover is a round marbled disc swirling three of its swatches.
+- **Type.** A system grotesk throughout: titles Semibold 17 centred, segment labels Medium 15, row heads Semibold 11 in tracked capitals and faint grey, set names Medium 12 under their disc. Chinese: PingFang SC Medium and Regular; row heads of two to four glyphs.
+- **Shape & depth.** Standard grey segmented controls; trays r14 with no border or shadow; swatches sit loose on white with their own photoreal shading, never boxed. Line art is 1.5 pt soft black `#1C1A1A` on white tiles r12 with a gentle shadow (y 2, blur 8, 10 %).
+- **Emphasis device.** (1) The smear row: eight to ten swatches of one set in a horizontal row under a tiny capitals head, scrolling sideways; these rows are the only colourful elements on screen. (2) The fill: an uncoloured line figure that takes on a swatch's real texture exactly where it is applied, bare line elsewhere.
+- **Never.** Flat colour chips or plain circles for swatches; coloured chrome; hue on text; gradients in trays; dark panels behind swatches; cast shadows under swatches.

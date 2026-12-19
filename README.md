@@ -51,14 +51,33 @@ https://weepwood.github.io/page-mirror/
 - 这批仓库**不登记**到 `sites/mirror-sources.json`，因此自动导入 Action 不会重复克隆，也不会放宽「私有源禁止自动导入」的边界。
 - 迁入后源码与第三方站点素材已随公开仓库及 GitHub Pages 对外可见；上游字体、图片、商标与交互代码的许可仍需逐站核对，详见 [镜像迁移说明](docs/mirror-import.md)。
 
+## 第二批一次性导入（2026-12-20）
+
+按同一流程再迁入 7 个镜像仓库，站点清单增至 31 个。其中 5 个原为私有仓库，迁入后随本公开仓库与 GitHub Pages 对外可见。
+
+| 来源仓库 | 站点目录 | 分类 | 说明 |
+| --- | --- | --- | --- |
+| stringers-styles-mirror | `sites/stringers-styles/` | `snapshot` | stringers.io/styles/ 离线镜像 |
+| filament-clone | `sites/filament/` | `snapshot` | play.liyue.io/filament/ 离线镜像 |
+| kestrel-review-replica | `sites/kestrel-review/` | `snapshot` | VibeFather 模板演示页离线复刻 |
+| hacktron-clone | `sites/hacktron/` | `snapshot` | hacktron.ai 首页静态复刻 |
+| opencode-data-zh | `sites/opencode-data-zh/` | `snapshot` | opencode.ai/zh/data 本地化复刻 |
+| stripe-press-mirror | `sites/stripe-press/` | `snapshot` | 仅跳转入口，见下 |
+| boardui-next | `sites/boardui-next/` | `build` | Next.js 15 静态导出，源码在 `reference/source/` |
+
+- **Stripe Press 不整仓迁入**：完整镜像 678 MB / 7873 个文件，超出统一仓库与 Pages 的合理体量，继续托管在用户根站点 <https://weepwood.github.io/>；`sites/stripe-press/` 只保留跳转页，跳转脚本的前缀已改为 `/page-mirror/sites/stripe-press`。
+- **transitions.dev 不迁入**：其上游许可证禁止再分发 transitions 库本身，且网站设计与标志保留所有权利，公开镜像会违反这两条；该仓库继续保持私有。
+- 迁入时修正两处来源仓库自带的问题：`hacktron` 的内部抓取材料 `_build/` 移入 `reference/_build/`（不随 Pages 发布）；`opencode-data-zh` 的 `assets/shell.css` 中 4 处 IBM Plex Mono 字体路径修正为相对 CSS 文件的 `fonts/…`。
+- 与第一批相同：不登记到 `sites/mirror-sources.json`，状态一律为 `review`，原仓库保留历史。
+
 ## 站点分类
 
 `registry.json` 每个站点都有 `kind` 与 `tags`，由 `scripts/registry-rules.mjs` 强制校验：
 
 | kind | 含义 | 数量 |
 | --- | --- | ---: |
-| `snapshot` | 直接复制的静态快照 | 16 |
-| `build` | 导入前在本地构建出的静态产物 | 2 |
+| `snapshot` | 直接复制的静态快照 | 23 |
+| `build` | 导入前在本地构建出的静态产物 | 3 |
 | `source` | 部署期才构建的 Vite 源码 | 1 |
 | `original` | 本仓库直接维护或从头复刻 | 4 |
 
@@ -87,7 +106,7 @@ https://weepwood.github.io/page-mirror/
     npm run audit                        # 依次运行上面三个审计
     npm run check                        # validate + test + build
 
-构建时只把浏览器资源复制进 `.site-build/sites/<slug>/`，并在产物根目录发布 `404.html`、`robots.txt`、`favicon.svg` 与由 registry 生成的 `sitemap.xml`（全量构建 24 个 URL；`--only` 只列出产物中实际存在的站点）；规则集中在 `scripts/site-assets.mjs`：`MIRROR-IMPORT.json`、`package*.json`、`snapshot-status.json`、本地服务/采集/校验脚本（`server.js`、`shot*.js`、`validate.mjs` 等）、凭据文件、sourcemap 与 `reference/` 源码都不会发布。
+构建时只把浏览器资源复制进 `.site-build/sites/<slug>/`，并在产物根目录发布 `404.html`、`robots.txt`、`favicon.svg` 与由 registry 生成的 `sitemap.xml`（全量构建 32 个 URL；`--only` 只列出产物中实际存在的站点）；规则集中在 `scripts/site-assets.mjs`：`MIRROR-IMPORT.json`、`package*.json`、`snapshot-status.json`、本地服务/采集/校验脚本（`server.js`、`shot*.js`、`validate.mjs` 等）、凭据文件、sourcemap 与 `reference/` 源码都不会发布。
 
 三个审计脚本不纳入 `npm run check`：它们会写入报告文件，适合验收前手动运行并提交结果；其中 `audit:build -- --check` 是只读门禁，已接入 CI 的构建后检查。`npm run preview` 会把 `.site-build/` 挂到 `/page-mirror/` 子路径，缺失路径回退自定义 404，便于本地复现线上资源 URL 与 404 推荐。
 
@@ -101,15 +120,17 @@ https://weepwood.github.io/page-mirror/
 
 基线（2026-11-08）：2442 个文件 / 152.0 MB / 23 个站点，18 组重复内容约 1.3 MB，错误 0、提示 0。重复资源多为各镜像自带的同一份脚本或贴图，按 1:1 独立原则不在构建期合并。
 
+第二批导入后（2026-12-20）：4099 个文件 / 235.5 MB / 31 个站点，46 组重复内容约 3.9 MB，错误 0、提示 0。
+
 ## 链接策略
 
 镜像快照通常只收录原站首页，站内导航仍指向原站根路径。经确认，**不自动改写镜像 HTML**：构建脚本只把本地确实存在的根绝对资源重写为相对路径，其余引用统一登记在自动生成的 [链接健康报告](docs/link-audit.md)。
 
-基线（2026-11-08）：636 处根绝对引用中 543 处为快照未收录的站内路由、6 处为上游快照缺失资源、87 处已适配，本地相对资源缺失 0。具体数字随产物变化，以报告为准；逐站处理规则见 [验收 SOP](docs/acceptance.md)。点击这类路由会落到自定义 404 页，页面会按请求路径推荐对应镜像的首页，而不是让访问者停在空白错误页。
+基线（2026-11-08）：636 处根绝对引用中 543 处为快照未收录的站内路由、6 处为上游快照缺失资源、87 处已适配，本地相对资源缺失 0。第二批导入后（2026-12-20）为 17798 处，其中站内路由 822、上游快照缺失资源 7、已适配 16969，本地相对资源缺失仍为 0。具体数字随产物变化，以报告为准；逐站处理规则见 [验收 SOP](docs/acceptance.md)。点击这类路由会落到自定义 404 页，页面会按请求路径推荐对应镜像的首页，而不是让访问者停在空白错误页。
 
 ## 第三方外链
 
-部分镜像快照保留了原站的外部脚本、字体与统计代码。`npm run audit:external` 会把这些请求登记到 [第三方外链报告](docs/external-assets.md)：当前 37 处外部引用涉及 16 个域名，其中 4 处为追踪/分析类（GTM 与 Twitter 广告像素，含 2 个原站统计 ID），其余 33 处为运行时 CDN 依赖。
+部分镜像快照保留了原站的外部脚本、字体与统计代码。`npm run audit:external` 会把这些请求登记到 [第三方外链报告](docs/external-assets.md)：当前 38 处外部引用涉及 17 个域名，其中 4 处为追踪/分析类（GTM 与 Twitter 广告像素，含 2 个原站统计 ID），其余 34 处为运行时 CDN 依赖。
 
 访问公开镜像时，浏览器会向这些第三方域名发起请求（携带当前页面 referrer）。按项目决议**只登记、不拦截、不改写**镜像 HTML；若后续决定阻断，需逐站评估后单独记录。授权与隐私状态应在逐站验收时核对。
 

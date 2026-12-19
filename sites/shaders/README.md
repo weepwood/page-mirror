@@ -58,6 +58,6 @@ MIRROR_PORT=<端口> node validate.mjs
 ## 线上加载修复（2026-12-20）
 
 - 症状：打开后地址栏被改写到仓库根站点 `https://weepwood.github.io/`，部分图片 404。
-- 原因：Nuxt 运行时配置里的路由基准是 `baseURL:"/"`；分块里的 `/images/…`、`/testimonials/…`、`/icon.svg` 等地址在仓库子路径下解析到域名根。
-- 处理：统一仓库构建期改写 `baseURL`、字面量与模板目录前缀，本目录源码未改动。
-- 已知差异：`_nuxt/builds/meta/*.json`、`api/v`、`api/geo` 不在快照内，Nuxt 会在控制台报 “Error fetching app manifest”，不影响渲染。页面经 `static.shaders.com` 引用的图片由原站代码拼接 CDN 地址，继续走真实 CDN，不使用本地副本；移动端的 `*-mobile.webp` 在上游 CDN 已是 404，原站同样不显示。`clerk.shaders.com` 鉴权接口返回 400。
+- 原因：Nuxt 运行时配置里的路由基准是 `baseURL:"/"`；分块里的 `/images/…`、`/testimonials/…`、`/icon.svg` 等地址在仓库子路径下解析到域名根。特性图的地址还会经原站的 CDN 辅助函数拼上 `https://static.shaders.com`，该函数只对自己的预发域名返回站内路径。
+- 处理：统一仓库构建期改写 `baseURL`、字面量与模板目录前缀；CDN 辅助函数 `_nuxt/DvSPVsiY.js` 就地补充一条规则——已挪到 `/page-mirror/sites/shaders/` 下的路径原样返回。2026-12-20 核对时上游 CDN 已删除其中 5 张图，改用本地快照后全部恢复显示。
+- 已知差异：`_nuxt/builds/meta/*.json`、`api/v`、`api/geo` 不在快照内，Nuxt 会在控制台报 “Error fetching app manifest”，不影响渲染。仅移动端首屏图 `product-hero-mobile.jpg` 未收录，仍指向 CDN（上游亦为 404）；其余移动端的 `*-mobile.webp` 取自本地快照，可正常显示。`clerk.shaders.com` 鉴权接口返回 400。
